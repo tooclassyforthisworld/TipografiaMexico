@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecaron" format="2">
+  <advance width="550"/>
+  <unicode hex="011B"/>
+  <anchor x="272.5" y="-73.01011333947076" name="bottom"/>
+  <anchor x="457.56" y="-13.010113339470763" name="ogonek"/>
+  <outline>
+    <component base="e"/>
+    <component base="uni030C" xOffset="272.5" yOffset="604.985765530713"/>
+  </outline>
+</glyph>

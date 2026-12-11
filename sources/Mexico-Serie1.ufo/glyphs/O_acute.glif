@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oacute" format="2">
+  <advance width="788"/>
+  <unicode hex="00D3"/>
+  <outline>
+    <contour>
+      <point x="407" y="952" type="line"/>
+      <point x="322" y="811" type="line"/>
+      <point x="387" y="784" type="line"/>
+      <point x="458" y="817"/>
+      <point x="522" y="889"/>
+      <point x="534" y="930" type="curve"/>
+    </contour>
+    <contour>
+      <point x="725" y="359" type="curve" smooth="yes"/>
+      <point x="725" y="633"/>
+      <point x="569" y="727"/>
+      <point x="391" y="727" type="curve" smooth="yes"/>
+      <point x="196" y="727"/>
+      <point x="50" y="633"/>
+      <point x="50" y="359" type="curve" smooth="yes"/>
+      <point x="50" y="55"/>
+      <point x="241" y="-8"/>
+      <point x="391" y="-8" type="curve" smooth="yes"/>
+      <point x="541" y="-8"/>
+      <point x="727" y="57"/>
+    </contour>
+    <contour>
+      <point x="575" y="359" type="curve" smooth="yes"/>
+      <point x="575" y="186"/>
+      <point x="506" y="116"/>
+      <point x="388" y="116" type="curve" smooth="yes"/>
+      <point x="270" y="116"/>
+      <point x="202" y="187"/>
+      <point x="202" y="356" type="curve" smooth="yes"/>
+      <point x="202" y="540"/>
+      <point x="256" y="602"/>
+      <point x="388" y="601" type="curve" smooth="yes"/>
+      <point x="524" y="600"/>
+      <point x="575" y="540"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="florin" format="2">
+  <advance width="556"/>
+  <unicode hex="0192"/>
+  <anchor x="251.5" y="799" name="top"/>
+  <anchor x="251.5" y="-270" name="bottom"/>
+  <anchor x="452.52" y="-210" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="341" y="380" type="line"/>
+      <point x="475" y="380" type="line"/>
+      <point x="475" y="477" type="line"/>
+      <point x="355" y="477" type="line"/>
+      <point x="370" y="565" type="line" smooth="yes"/>
+      <point x="376" y="597"/>
+      <point x="396" y="625"/>
+      <point x="437" y="625" type="curve" smooth="yes"/>
+      <point x="504" y="625" type="line"/>
+      <point x="516" y="728" type="line"/>
+      <point x="476" y="733"/>
+      <point x="439" y="737"/>
+      <point x="413" y="737" type="curve" smooth="yes"/>
+      <point x="270" y="737"/>
+      <point x="245" y="609"/>
+      <point x="235" y="564" type="curve" smooth="yes"/>
+      <point x="216" y="477" type="line"/>
+      <point x="79" y="477" type="line"/>
+      <point x="79" y="380" type="line"/>
+      <point x="201" y="380" type="line"/>
+      <point x="144" y="46" type="line" smooth="yes"/>
+      <point x="126" y="-60"/>
+      <point x="115" y="-95"/>
+      <point x="68" y="-95" type="curve" smooth="yes"/>
+      <point x="11" y="-95" type="line"/>
+      <point x="-13" y="-199" type="line"/>
+      <point x="15" y="-204"/>
+      <point x="58" y="-210"/>
+      <point x="91" y="-210" type="curve" smooth="yes"/>
+      <point x="236" y="-210"/>
+      <point x="269" y="-60"/>
+      <point x="282" y="21" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

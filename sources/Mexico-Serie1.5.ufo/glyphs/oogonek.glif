@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oogonek" format="2">
+  <advance width="601"/>
+  <unicode hex="01EB"/>
+  <anchor x="300.5120288272549" y="604.9767424602526" name="top"/>
+  <anchor x="300.5120288272549" y="-74" name="bottom"/>
+  <outline>
+    <component base="o"/>
+    <component base="uni0328" xOffset="496.2211707359686" yOffset="-14"/>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmacronbelow" format="2">
+  <advance width="286"/>
+  <unicode hex="1E3B"/>
+  <anchor x="160.5" y="855.9767424602526" name="top"/>
+  <anchor x="225.48" y="-20" name="ogonek"/>
+  <outline>
+    <component base="l"/>
+    <component base="uni0331" xOffset="160.5" yOffset="-80"/>
+  </outline>
+</glyph>

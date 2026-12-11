@@ -1,0 +1,10 @@
+sources:
+  - Mexico.designspace
+axisOrder:
+  - wdth
+  - wght
+familyName: Mexico
+buildVariable: true
+buildTTF: true
+buildOTF: true
+buildWebfont: false

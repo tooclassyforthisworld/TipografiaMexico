@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon" format="2">
+  <advance width="367"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="264" y="440" type="curve" smooth="yes"/>
+      <point x="264" y="498"/>
+      <point x="226" y="520"/>
+      <point x="185" y="520" type="curve" smooth="yes"/>
+      <point x="139" y="520"/>
+      <point x="105" y="498"/>
+      <point x="105" y="440" type="curve" smooth="yes"/>
+      <point x="105" y="377"/>
+      <point x="141" y="360"/>
+      <point x="185" y="360" type="curve" smooth="yes"/>
+      <point x="227" y="360"/>
+      <point x="264" y="378"/>
+    </contour>
+    <contour>
+      <point x="264" y="53" type="curve" smooth="yes"/>
+      <point x="264" y="111"/>
+      <point x="248" y="151"/>
+      <point x="185" y="151" type="curve" smooth="yes"/>
+      <point x="139" y="151"/>
+      <point x="105" y="129"/>
+      <point x="105" y="71" type="curve" smooth="yes"/>
+      <point x="105" y="27"/>
+      <point x="126" y="14"/>
+      <point x="151" y="5" type="curve" smooth="yes"/>
+      <point x="174" y="-3"/>
+      <point x="159" y="-42"/>
+      <point x="135" y="-73" type="curve"/>
+      <point x="157" y="-102" type="line"/>
+      <point x="229" y="-63"/>
+      <point x="264" y="-19"/>
+    </contour>
+  </outline>
+</glyph>

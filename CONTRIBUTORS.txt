@@ -1,0 +1,7 @@
+# Contributors
+# Variable-font project: conversion of the static OTFs to UFO/designspace, interpolation fixes, extended
+# Latin coverage for the languages of Mexico, build scripts.
+Claude (Anthropic), working for Adolfo (tooclassyforthisworld) - project conversion, December 2026
+
+# Character-set reference
+Typemade - tm-Latin-MX character set (MIT): https://github.com/Typemade/tm-Latin-MX

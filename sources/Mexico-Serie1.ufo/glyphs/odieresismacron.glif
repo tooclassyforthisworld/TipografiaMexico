@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odieresismacron" format="2">
+  <advance width="623"/>
+  <unicode hex="022B"/>
+  <anchor x="312.0113894200782" y="-74" name="bottom"/>
+  <anchor x="518.7400453793376" y="-14" name="ogonek"/>
+  <outline>
+    <component base="o"/>
+    <component base="dieresiscomb" xOffset="312.0113894200782" yOffset="603.9706256925532"/>
+    <component base="uni0304" xOffset="312.0113894200782" yOffset="780.9706256925532"/>
+  </outline>
+</glyph>

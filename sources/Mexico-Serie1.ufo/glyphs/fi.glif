@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fi" format="2">
+  <advance width="629"/>
+  <unicode hex="FB01"/>
+  <outline>
+    <contour>
+      <point x="334" y="689" type="line"/>
+      <point x="352" y="804" type="line"/>
+      <point x="319" y="812"/>
+      <point x="280" y="813"/>
+      <point x="251" y="813" type="curve" smooth="yes"/>
+      <point x="150" y="813"/>
+      <point x="95" y="737"/>
+      <point x="95" y="657" type="curve" smooth="yes"/>
+      <point x="95" y="532" type="line"/>
+      <point x="37" y="532" type="line"/>
+      <point x="37" y="418" type="line"/>
+      <point x="95" y="418" type="line"/>
+      <point x="95" y="0" type="line"/>
+      <point x="235" y="0" type="line"/>
+      <point x="235" y="418" type="line"/>
+      <point x="345" y="418" type="line"/>
+      <point x="345" y="532" type="line"/>
+      <point x="235" y="532" type="line"/>
+      <point x="235" y="633" type="line" smooth="yes"/>
+      <point x="235" y="661"/>
+      <point x="242" y="689"/>
+      <point x="275" y="689" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="554" y="663" type="curve" smooth="yes"/>
+      <point x="554" y="721"/>
+      <point x="516" y="743"/>
+      <point x="475" y="743" type="curve" smooth="yes"/>
+      <point x="429" y="743"/>
+      <point x="395" y="721"/>
+      <point x="395" y="663" type="curve" smooth="yes"/>
+      <point x="395" y="600"/>
+      <point x="431" y="583"/>
+      <point x="475" y="583" type="curve" smooth="yes"/>
+      <point x="517" y="583"/>
+      <point x="554" y="601"/>
+    </contour>
+    <contour>
+      <point x="404" y="532" type="line"/>
+      <point x="404" y="0" type="line"/>
+      <point x="544" y="0" type="line"/>
+      <point x="544" y="532" type="line"/>
+    </contour>
+  </outline>
+</glyph>

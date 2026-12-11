@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Udotbelow" format="2">
+  <advance width="572"/>
+  <unicode hex="1EE4"/>
+  <anchor x="286.0" y="785" name="top"/>
+  <anchor x="469.16" y="-7" name="ogonek"/>
+  <outline>
+    <component base="U"/>
+    <component base="dotbelowcomb" xOffset="286.0" yOffset="-67"/>
+  </outline>
+</glyph>

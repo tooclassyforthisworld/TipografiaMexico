@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Otilde" format="2">
+  <advance width="645"/>
+  <unicode hex="00D5"/>
+  <outline>
+    <contour>
+      <point x="469" y="887" type="line"/>
+      <point x="449" y="873"/>
+      <point x="432" y="865"/>
+      <point x="403" y="865" type="curve" smooth="yes"/>
+      <point x="361" y="865"/>
+      <point x="298" y="894"/>
+      <point x="257" y="894" type="curve" smooth="yes"/>
+      <point x="215" y="894"/>
+      <point x="180" y="865"/>
+      <point x="151" y="825" type="curve"/>
+      <point x="198" y="791" type="line"/>
+      <point x="214" y="803"/>
+      <point x="226" y="814"/>
+      <point x="257" y="814" type="curve" smooth="yes"/>
+      <point x="296" y="814"/>
+      <point x="357" y="785"/>
+      <point x="401" y="785" type="curve" smooth="yes"/>
+      <point x="460" y="785"/>
+      <point x="501" y="831"/>
+      <point x="515" y="855" type="curve"/>
+    </contour>
+    <contour>
+      <point x="604" y="359" type="curve" smooth="yes"/>
+      <point x="606" y="630"/>
+      <point x="475" y="725"/>
+      <point x="324" y="725" type="curve" smooth="yes"/>
+      <point x="166" y="725"/>
+      <point x="41" y="624"/>
+      <point x="41" y="359" type="curve" smooth="yes"/>
+      <point x="41" y="51"/>
+      <point x="181" y="-7"/>
+      <point x="324" y="-7" type="curve" smooth="yes"/>
+      <point x="468" y="-7"/>
+      <point x="606" y="52"/>
+    </contour>
+    <contour>
+      <point x="493" y="359" type="curve" smooth="yes"/>
+      <point x="493" y="179"/>
+      <point x="447" y="96"/>
+      <point x="321" y="96" type="curve" smooth="yes"/>
+      <point x="200" y="96"/>
+      <point x="148" y="183"/>
+      <point x="148" y="356" type="curve" smooth="yes"/>
+      <point x="148" y="541"/>
+      <point x="200" y="624"/>
+      <point x="321" y="623" type="curve" smooth="yes"/>
+      <point x="443" y="623"/>
+      <point x="493" y="546"/>
+    </contour>
+  </outline>
+</glyph>

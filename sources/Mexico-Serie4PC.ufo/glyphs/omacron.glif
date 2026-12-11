@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omacron" format="2">
+  <advance width="517"/>
+  <unicode hex="014D"/>
+  <anchor x="258.5116659177106" y="-74" name="bottom"/>
+  <anchor x="424.58053201517066" y="-14" name="ogonek"/>
+  <outline>
+    <component base="o"/>
+    <component base="uni0304" xOffset="258.5116659177106" yOffset="603.9706256925532"/>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ubar" format="2">
+  <advance width="662"/>
+  <unicode hex="0244"/>
+  <anchor x="331.64" y="785" name="top"/>
+  <anchor x="331.64" y="-68" name="bottom"/>
+  <anchor x="528.86" y="-8" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="591.14" y="718" type="line"/>
+      <point x="437.14" y="718" type="line"/>
+      <point x="436.14" y="286" type="line" smooth="yes"/>
+      <point x="435.14" y="177"/>
+      <point x="410.14" y="128"/>
+      <point x="333.14" y="128" type="curve" smooth="yes"/>
+      <point x="258.14" y="128"/>
+      <point x="230.14" y="177"/>
+      <point x="230.14" y="284" type="curve" smooth="yes"/>
+      <point x="229.14" y="719" type="line"/>
+      <point x="72.14" y="718" type="line"/>
+      <point x="72.14" y="292" type="line" smooth="yes"/>
+      <point x="72.14" y="50"/>
+      <point x="189.14" y="-8"/>
+      <point x="331.14" y="-8" type="curve" smooth="yes"/>
+      <point x="473.14" y="-8"/>
+      <point x="590.14" y="52"/>
+      <point x="591.14" y="292" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="41" y="294" type="line"/>
+      <point x="622" y="294" type="line"/>
+      <point x="622" y="424" type="line"/>
+      <point x="41" y="424" type="line"/>
+    </contour>
+  </outline>
+</glyph>

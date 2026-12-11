@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="400" maximum="700" default="400">
+      <labels>
+        <label uservalue="400" name="Regular" elidable="true"/>
+        <label uservalue="700" name="Bold"/>
+      </labels>
+    </axis>
+    <axis tag="wdth" name="Width" minimum="90.8" maximum="109.1" default="100">
+      <labels>
+        <label uservalue="90.8" name="Condensed"/>
+        <label uservalue="100" name="Normal" elidable="true"/>
+        <label uservalue="109.1" name="Extended"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="Mexico-Serie1.ufo" name="Mexico Serie1" familyname="Mexico" stylename="Bold Serie1">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="109.1"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie4PA.ufo" name="Mexico Serie4PA" familyname="Mexico" stylename="Regular Serie4PA">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="109.1"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie1.5.ufo" name="Mexico Serie1.5" familyname="Mexico" stylename="Bold Serie1.5">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="104.6"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie4PB.ufo" name="Mexico Serie4PB" familyname="Mexico" stylename="Regular Serie4PB">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="104.6"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie2.ufo" name="Mexico Serie2" familyname="Mexico" stylename="Bold Serie2">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie4PC.ufo" name="Mexico Serie4PC" familyname="Mexico" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie2.5.ufo" name="Mexico Serie2.5" familyname="Mexico" stylename="Bold Serie2.5">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="95.4"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie4PD.ufo" name="Mexico Serie4PD" familyname="Mexico" stylename="Regular Serie4PD">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="95.4"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie3.ufo" name="Mexico Serie3" familyname="Mexico" stylename="Bold Serie3">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="90.8"/>
+      </location>
+    </source>
+    <source filename="Mexico-Serie4PE.ufo" name="Mexico Serie4PE" familyname="Mexico" stylename="Regular Serie4PE">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="90.8"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Mexico Condensed" familyname="Mexico" stylename="Condensed" filename="instances/Mexico-Condensed.ufo" postscriptfontname="Mexico-Condensed" stylemapfamilyname="Mexico Condensed" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="90.8"/>
+      </location>
+    </instance>
+    <instance name="Mexico Regular" familyname="Mexico" stylename="Regular" filename="instances/Mexico-Regular.ufo" postscriptfontname="Mexico-Regular" stylemapfamilyname="Mexico" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Mexico Extended" familyname="Mexico" stylename="Extended" filename="instances/Mexico-Extended.ufo" postscriptfontname="Mexico-Extended" stylemapfamilyname="Mexico Extended" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="109.1"/>
+      </location>
+    </instance>
+    <instance name="Mexico Condensed Bold" familyname="Mexico" stylename="Condensed Bold" filename="instances/Mexico-CondensedBold.ufo" postscriptfontname="Mexico-CondensedBold" stylemapfamilyname="Mexico Condensed" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="90.8"/>
+      </location>
+    </instance>
+    <instance name="Mexico Bold" familyname="Mexico" stylename="Bold" filename="instances/Mexico-Bold.ufo" postscriptfontname="Mexico-Bold" stylemapfamilyname="Mexico" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Mexico Extended Bold" familyname="Mexico" stylename="Extended Bold" filename="instances/Mexico-ExtendedBold.ufo" postscriptfontname="Mexico-ExtendedBold" stylemapfamilyname="Mexico Extended" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="109.1"/>
+      </location>
+    </instance>
+  </instances>
+  <lib>
+    <dict>
+      <key>public.skipExportGlyphs</key>
+      <array>
+        <string>arrowD2</string>
+        <string>arrowD3</string>
+        <string>arrowD4</string>
+        <string>arrowD5</string>
+        <string>estimate</string>
+        <string>germandbls</string>
+        <string>pi</string>
+        <string>thorn</string>
+        <string>uni0472</string>
+        <string>uni0473</string>
+      </array>
+    </dict>
+  </lib>
+</designspace>

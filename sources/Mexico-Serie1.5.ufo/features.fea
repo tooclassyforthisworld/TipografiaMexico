@@ -1,0 +1,16 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@MarkAbove = [gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 dotaccentcomb dieresiscomb uni030A hungarumlautcomb uni030C];
+@MarkBelow = [dotbelowcomb uni0324 uni0325 uni032C uni032D uni032E uni0330 uni0331 uni0327];
+
+feature ccmp {
+    # an i carrying a mark above loses its dot (otherwise the mark would sit on top of the dot)
+    sub i' @MarkAbove by dotlessi;
+    sub i' @MarkBelow @MarkAbove by dotlessi;
+} ccmp;
+
+feature liga {
+    sub f l by fl;
+    sub f i by fi;
+} liga;

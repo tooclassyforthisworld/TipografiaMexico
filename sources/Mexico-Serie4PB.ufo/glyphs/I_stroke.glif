@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Istroke" format="2">
+  <advance width="290"/>
+  <unicode hex="0197"/>
+  <anchor x="145.0" y="784" name="top"/>
+  <anchor x="145.0" y="-60" name="bottom"/>
+  <anchor x="184.9" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="197.5" y="718" type="line"/>
+      <point x="92.5" y="718" type="line"/>
+      <point x="92.5" y="0" type="line"/>
+      <point x="197.5" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="40" y="322" type="line"/>
+      <point x="250" y="322" type="line"/>
+      <point x="250" y="396" type="line"/>
+      <point x="40" y="396" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="1027"/>
+  <unicode hex="2122"/>
+  <outline>
+    <contour>
+      <point x="52" y="633" type="line"/>
+      <point x="166" y="633" type="line"/>
+      <point x="166" y="306" type="line"/>
+      <point x="278" y="306" type="line"/>
+      <point x="278" y="633" type="line"/>
+      <point x="393" y="633" type="line"/>
+      <point x="393" y="718" type="line"/>
+      <point x="52" y="718" type="line"/>
+    </contour>
+    <contour>
+      <point x="776" y="535" type="line"/>
+      <point x="776.4" y="530.3" type="line"/>
+      <point x="796" y="300" type="line"/>
+      <point x="912" y="300" type="line"/>
+      <point x="875" y="718" type="line"/>
+      <point x="759" y="718" type="line"/>
+      <point x="681.58" y="516.12" type="line"/>
+      <point x="680" y="512" type="line"/>
+      <point x="608" y="718" type="line"/>
+      <point x="492" y="718" type="line"/>
+      <point x="459" y="300" type="line"/>
+      <point x="578" y="300" type="line"/>
+      <point x="582.9" y="530.3" type="line"/>
+      <point x="583" y="535" type="line"/>
+      <point x="639" y="366" type="line"/>
+      <point x="725" y="366" type="line"/>
+    </contour>
+  </outline>
+</glyph>
