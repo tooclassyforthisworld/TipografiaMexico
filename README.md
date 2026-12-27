@@ -40,6 +40,7 @@ original brief. `wdth` = mean advance of A–Z a–z 0–9 relative to each grou
   (U+1D43 U+1D49 U+1D52 U+02B3 U+02E2 U+1D58). The superiors are redrawn per master with measured optical compensation (stem 65–75 % kept,
   hairlines more, open counters/apertures/ink traps, overshoot, looser sidebearings), not scaled; `º ª` are components of `ᵒ ᵃ`.
   Per-master percentages: `documentation/ast-compensation.md`; build `scripts/build_asturian.py`; checks `scripts/test_asturian.py`.
+* Digit spacing evened out in all masters (the sources had irregular sidebearings and, in Bold, colliding pairs such as `01`, `12`, `71`, `1.5`): flat sides = 0.43 × stem, curved/open sides by measured openness, pair kerning recomputed. Details: `documentation/digit-spacing.md`; `scripts/fix_digit_spacing.py`, `scripts/test_digits.py`.
 * Metrics unified (ascender 718, descender −282, cap 718, x 524, typo = hhea, lineGap 0, win 977/282, USE_TYPO_METRICS).
 
 ## Open points

@@ -3165,12 +3165,22 @@
     </dict>
     <key>eight</key>
     <dict>
+      <key>five</key>
+      <integer>-5</integer>
+      <key>four</key>
+      <integer>-20</integer>
+      <key>one</key>
+      <integer>-20</integer>
       <key>ordfeminine</key>
       <integer>10</integer>
       <key>ordmasculine</key>
       <integer>10</integer>
-      <key>uni02B3</key>
-      <integer>10</integer>
+      <key>seven</key>
+      <integer>-20</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-20</integer>
       <key>uni1D43</key>
       <integer>10</integer>
       <key>uni1D49</key>
@@ -3252,10 +3262,20 @@
     </dict>
     <key>five</key>
     <dict>
-      <key>uni02B3</key>
-      <integer>10</integer>
-      <key>uni02E2</key>
-      <integer>10</integer>
+      <key>five</key>
+      <integer>-20</integer>
+      <key>four</key>
+      <integer>-20</integer>
+      <key>nine</key>
+      <integer>-20</integer>
+      <key>one</key>
+      <integer>-20</integer>
+      <key>seven</key>
+      <integer>-20</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-15</integer>
       <key>uni1D58</key>
       <integer>10</integer>
     </dict>
@@ -3269,6 +3289,25 @@
       <integer>-15</integer>
       <key>ydieresis</key>
       <integer>-15</integer>
+    </dict>
+    <key>four</key>
+    <dict>
+      <key>five</key>
+      <integer>-15</integer>
+      <key>four</key>
+      <integer>-25</integer>
+      <key>nine</key>
+      <integer>-15</integer>
+      <key>one</key>
+      <integer>-30</integer>
+      <key>period</key>
+      <integer>-10</integer>
+      <key>seven</key>
+      <integer>-25</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-25</integer>
     </dict>
     <key>g</key>
     <dict>
@@ -3518,22 +3557,38 @@
     </dict>
     <key>nine</key>
     <dict>
+      <key>comma</key>
+      <integer>-15</integer>
+      <key>five</key>
+      <integer>-5</integer>
+      <key>four</key>
+      <integer>-15</integer>
+      <key>one</key>
+      <integer>-20</integer>
       <key>ordfeminine</key>
       <integer>15</integer>
       <key>ordmasculine</key>
-      <integer>15</integer>
+      <integer>10</integer>
+      <key>period</key>
+      <integer>-20</integer>
+      <key>seven</key>
+      <integer>-30</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-25</integer>
       <key>uni02B3</key>
-      <integer>20</integer>
+      <integer>15</integer>
       <key>uni02E2</key>
       <integer>10</integer>
       <key>uni1D43</key>
       <integer>15</integer>
       <key>uni1D49</key>
-      <integer>15</integer>
+      <integer>10</integer>
       <key>uni1D52</key>
-      <integer>15</integer>
+      <integer>10</integer>
       <key>uni1D58</key>
-      <integer>15</integer>
+      <integer>10</integer>
     </dict>
     <key>ntilde</key>
     <dict>
@@ -3658,32 +3713,20 @@
     </dict>
     <key>one</key>
     <dict>
-      <key>eight</key>
-      <integer>-35</integer>
-      <key>five</key>
-      <integer>-35</integer>
       <key>four</key>
-      <integer>-35</integer>
+      <integer>-15</integer>
       <key>hyphen</key>
       <integer>-75</integer>
-      <key>nine</key>
-      <integer>-35</integer>
-      <key>one</key>
-      <integer>-95</integer>
       <key>ordfeminine</key>
       <integer>15</integer>
       <key>ordmasculine</key>
       <integer>20</integer>
-      <key>period</key>
-      <integer>-125</integer>
       <key>seven</key>
-      <integer>-35</integer>
-      <key>six</key>
-      <integer>-35</integer>
+      <integer>-15</integer>
       <key>three</key>
-      <integer>-35</integer>
+      <integer>-20</integer>
       <key>two</key>
-      <integer>-35</integer>
+      <integer>-10</integer>
       <key>uni02B3</key>
       <integer>30</integer>
       <key>uni02E2</key>
@@ -3696,8 +3739,6 @@
       <integer>20</integer>
       <key>uni1D58</key>
       <integer>30</integer>
-      <key>zero</key>
-      <integer>-55</integer>
     </dict>
     <key>oslash</key>
     <dict>
@@ -4196,31 +4237,60 @@
     <key>seven</key>
     <dict>
       <key>comma</key>
-      <integer>-190</integer>
+      <integer>-45</integer>
+      <key>eight</key>
+      <integer>-20</integer>
+      <key>five</key>
+      <integer>-15</integer>
       <key>four</key>
-      <integer>-75</integer>
+      <integer>-30</integer>
       <key>hyphen</key>
       <integer>-95</integer>
-      <key>ordfeminine</key>
-      <integer>20</integer>
+      <key>nine</key>
+      <integer>-15</integer>
+      <key>one</key>
+      <integer>-30</integer>
       <key>ordmasculine</key>
-      <integer>35</integer>
+      <integer>10</integer>
       <key>period</key>
-      <integer>-190</integer>
+      <integer>-45</integer>
+      <key>seven</key>
+      <integer>-30</integer>
       <key>six</key>
-      <integer>-40</integer>
+      <integer>-20</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-30</integer>
       <key>uni02B3</key>
-      <integer>40</integer>
+      <integer>15</integer>
       <key>uni02E2</key>
-      <integer>30</integer>
-      <key>uni1D43</key>
-      <integer>20</integer>
+      <integer>15</integer>
       <key>uni1D49</key>
-      <integer>35</integer>
+      <integer>10</integer>
       <key>uni1D52</key>
-      <integer>35</integer>
+      <integer>10</integer>
       <key>uni1D58</key>
-      <integer>40</integer>
+      <integer>15</integer>
+      <key>zero</key>
+      <integer>-15</integer>
+    </dict>
+    <key>six</key>
+    <dict>
+      <key>five</key>
+      <integer>-25</integer>
+      <key>four</key>
+      <integer>-20</integer>
+      <key>nine</key>
+      <integer>-20</integer>
+      <key>one</key>
+      <integer>-25</integer>
+      <key>seven</key>
+      <integer>-20</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-20</integer>
     </dict>
     <key>space</key>
     <dict>
@@ -4302,25 +4372,41 @@
     </dict>
     <key>three</key>
     <dict>
-      <key>ordfeminine</key>
-      <integer>10</integer>
+      <key>five</key>
+      <integer>-10</integer>
+      <key>four</key>
+      <integer>-20</integer>
+      <key>nine</key>
+      <integer>-10</integer>
+      <key>one</key>
+      <integer>-20</integer>
       <key>ordmasculine</key>
       <integer>10</integer>
-      <key>uni1D43</key>
-      <integer>10</integer>
-      <key>uni1D49</key>
-      <integer>10</integer>
+      <key>seven</key>
+      <integer>-25</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-20</integer>
       <key>uni1D52</key>
-      <integer>10</integer>
-      <key>uni1D58</key>
       <integer>10</integer>
     </dict>
     <key>two</key>
     <dict>
+      <key>four</key>
+      <integer>-30</integer>
+      <key>one</key>
+      <integer>-25</integer>
       <key>ordfeminine</key>
       <integer>20</integer>
       <key>ordmasculine</key>
       <integer>20</integer>
+      <key>seven</key>
+      <integer>-30</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-30</integer>
       <key>uni02B3</key>
       <integer>20</integer>
       <key>uni02E2</key>
@@ -4830,12 +4916,20 @@
     </dict>
     <key>zero</key>
     <dict>
+      <key>four</key>
+      <integer>-15</integer>
       <key>one</key>
-      <integer>-55</integer>
+      <integer>-15</integer>
       <key>ordfeminine</key>
       <integer>15</integer>
       <key>ordmasculine</key>
       <integer>10</integer>
+      <key>seven</key>
+      <integer>-25</integer>
+      <key>three</key>
+      <integer>-30</integer>
+      <key>two</key>
+      <integer>-20</integer>
       <key>uni02B3</key>
       <integer>15</integer>
       <key>uni02E2</key>
@@ -4847,9 +4941,7 @@
       <key>uni1D52</key>
       <integer>10</integer>
       <key>uni1D58</key>
-      <integer>15</integer>
-      <key>zero</key>
-      <integer>40</integer>
+      <integer>10</integer>
     </dict>
   </dict>
 </plist>
