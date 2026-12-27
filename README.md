@@ -1,3 +1,5 @@
+<p align="center"><img src="documentation/banner.png" alt="Tipografía México: variable font with weight and width axes, shown on signage-colour panels with representative glyphs" width="100%"></p>
+
 # Mexico — variable version of Tipografía México
 
 Two-axis variable font (`wght` 400–700, `wdth` 90.8–109.1) built from the ten static masters of
@@ -8,7 +10,7 @@ standard font-project layout.
 ```
 sources/   Mexico.designspace, config.yaml, Mexico-Serie*.ufo (10 masters), original/ (untouched upstream files)
 fonts/     variable/Mexico[wdth,wght].ttf, ttf/ and otf/ (6 static instances: Condensed/Regular/Extended x Regular/Bold)
-scripts/   reproducible pipeline (see below)      documentation/  coverage and deviation reports
+scripts/   reproducible pipeline (see below)      documentation/  banner, coverage and deviation reports
 ```
 Rebuild: `bash scripts/build.sh` (needs `gftools`, `fontmake`, `ufoLib2`).
 

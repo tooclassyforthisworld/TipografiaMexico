@@ -1,0 +1,100 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Tipografía México banner</title>
+<style>
+@font-face{
+  font-family:"Mexico";
+  src:url("../../fonts/variable/Mexico%5Bwdth%2Cwght%5D.ttf") format("truetype");
+  font-weight:400 700; font-stretch:90.8% 109.1%;
+}
+:root{
+  --yellow:#FFCA06; --lime:#BCD630; --blue:#32479D; --white:#FFFFFF;
+  --brown:#965124; --orange:#F05222; --red:#BD2025; --green:#007150; --ink:#111;
+}
+*{box-sizing:border-box;margin:0}
+html,body{width:1600px;height:720px;background:#0e0e0e;overflow:hidden}
+body{font-family:"Mexico",sans-serif;color:var(--ink);font-kerning:normal;
+  font-feature-settings:"kern","ccmp","liga";}
+.board{width:1600px;height:720px;padding:14px;display:grid;gap:12px;
+  grid-template-columns:repeat(8,1fr);grid-template-rows:392px 1fr}
+.p{position:relative;border-radius:14px;overflow:hidden}
+.p::after{content:"";position:absolute;inset:9px;border:2.5px solid currentColor;border-radius:8px;opacity:.9;pointer-events:none}
+.v{font-variation-settings:"wght" var(--w),"wdth" var(--d)}
+
+/* title */
+.title{grid-column:1 / span 4;background:var(--green);color:#fff;padding:46px 54px 0}
+.title .l{display:inline-block;white-space:nowrap;line-height:.98}
+.title .ln{display:block;height:auto}
+.title .ln + .ln{margin-top:16px}
+.title .sub{position:absolute;left:54px;right:54px;bottom:36px;display:flex;justify-content:space-between;
+  font-size:23px;letter-spacing:.06em;text-transform:uppercase;
+  font-variation-settings:"wght" 400,"wdth" 100}
+.title .sub b{font-variation-settings:"wght" 700,"wdth" 100;font-weight:700}
+
+/* width / weight ladder */
+.ladder{grid-column:5 / span 4;background:var(--white);padding:26px 34px 0}
+.ladder .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;margin-top:2px}
+.ladder .h{font-size:19px;letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between;
+  border-bottom:2.5px solid var(--ink);padding-bottom:6px;margin-bottom:8px;font-variation-settings:"wght" 700,"wdth" 100}
+.ladder .h span:last-child{font-variation-settings:"wght" 400,"wdth" 100}
+.ladder .row{height:62px;display:flex;align-items:center;white-space:nowrap;font-size:56px;line-height:1;position:relative}
+.ladder .row small{position:absolute;right:0;top:8px;font-size:15px;letter-spacing:.05em;font-variation-settings:"wght" 400,"wdth" 100;opacity:.8}
+.ladder .row.sel{box-shadow:none}
+
+/* glyph tiles */
+.t{grid-column:span 1;display:flex;align-items:flex-end;justify-content:center;font-size:170px;line-height:1;padding-bottom:52px}  /* shared baseline across all tiles */
+.t .lab{position:absolute;left:22px;bottom:18px;font-size:17px;letter-spacing:.08em;text-transform:uppercase;line-height:1;
+  font-variation-settings:"wght" 700,"wdth" 100}
+.t .g{display:block;white-space:nowrap}
+.t.n{font-size:150px}
+</style>
+
+<div class="board">
+  <section class="p title">
+    <div class="ln"><span class="l v" id="l1" style="--w:400;--d:109.1">Tipografía</span></div>
+    <div class="ln"><span class="l v" id="l2" style="--w:700;--d:90.8">México</span></div>
+    <div class="sub"><span><b>Variable font</b> · wght × wdth</span><span>UFO 3 · Fontra</span></div>
+  </section>
+
+  <section class="p ladder">
+    <div class="cols">
+      <div><div class="h"><span>Bold</span><span>700</span></div><div id="colB"></div></div>
+      <div><div class="h"><span>Regular</span><span>400</span></div><div id="colR"></div></div>
+    </div>
+  </section>
+
+  <!-- order follows the signage palette -->
+  <section class="p t v" style="background:var(--yellow);--w:700;--d:90.8"><span class="g">Ñ</span><span class="lab">700 · 90.8</span></section>
+  <section class="p t v" style="background:var(--lime);--w:400;--d:109.1"><span class="g">á</span><span class="lab">400 · 109.1</span></section>
+  <section class="p t v" style="background:var(--blue);color:#fff;--w:700;--d:100"><span class="g">Ʉ</span><span class="lab">700 · 100</span></section>
+  <section class="p t v" style="background:var(--white);--w:400;--d:100"><span class="g">¿¡</span><span class="lab">400 · 100</span></section>
+  <section class="p t v" style="background:var(--brown);color:#fff;--w:700;--d:109.1"><span class="g">ō</span><span class="lab">700 · 109.1</span></section>
+  <section class="p t v" style="background:var(--orange);--w:400;--d:90.8"><span class="g">ạ́</span><span class="lab">400 · 90.8</span></section>
+  <section class="p t v" style="background:var(--red);color:#fff;--w:700;--d:100"><span class="g">Kʼ</span><span class="lab">700 · 100</span></section>
+  <section class="p t v" style="background:var(--green);color:#fff;--w:700;--d:95.4"><span class="g">35</span><span class="lab">700 · 95.4</span></section>
+</div>
+
+<script>
+const widths=[109.1,104.6,100,95.4,90.8];
+for(const [id,w] of [["colB",700],["colR",400]]){
+  document.getElementById(id).innerHTML=widths.map(d=>
+    `<div class="row v" style="--w:${w};--d:${d}">MÉXICO<small>${d}</small></div>`).join("");
+}
+function fit(el,target,max){ // scale font-size so the line is exactly `target` px wide
+  el.style.fontSize="100px"; const w=el.getBoundingClientRect().width;
+  el.style.fontSize=Math.min(max,100*target/w)+"px";
+}
+document.fonts.ready.then(()=>{
+  const inner=document.querySelector(".title").clientWidth-108;
+  fit(document.getElementById("l1"),inner,124);
+  fit(document.getElementById("l2"),inner,158);
+  document.body.dataset.ready="1";
+});
+// glyph tiles must stay inside their panel width
+document.fonts.ready.then(()=>{
+  document.querySelectorAll(".t .g").forEach(g=>{
+    const t=g.closest(".t"), r=g.getBoundingClientRect(), avail=t.clientWidth-44;
+    if(r.width>avail) g.style.fontSize=(170*avail/r.width)+"px";
+  });
+});
+</script>
