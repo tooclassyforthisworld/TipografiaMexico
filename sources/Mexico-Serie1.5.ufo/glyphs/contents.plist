@@ -60,6 +60,8 @@
     <string>G_.glif</string>
     <key>H</key>
     <string>H_.glif</string>
+    <key>Hdotbelow</key>
+    <string>H_dotbelow.glif</string>
     <key>I</key>
     <string>I_.glif</string>
     <key>Iacute</key>
@@ -84,6 +86,8 @@
     <string>K_.glif</string>
     <key>L</key>
     <string>L_.glif</string>
+    <key>Ldotbelow</key>
+    <string>L_dotbelow.glif</string>
     <key>Lslash</key>
     <string>L_slash.glif</string>
     <key>M</key>
@@ -366,6 +370,8 @@
     <string>guilsinglright.glif</string>
     <key>h</key>
     <string>h.glif</string>
+    <key>hdotbelow</key>
+    <string>hdotbelow.glif</string>
     <key>hungarumlaut</key>
     <string>hungarumlaut.glif</string>
     <key>hungarumlautcomb</key>
@@ -402,6 +408,8 @@
     <string>k.glif</string>
     <key>l</key>
     <string>l.glif</string>
+    <key>ldotbelow</key>
+    <string>ldotbelow.glif</string>
     <key>less</key>
     <string>less.glif</string>
     <key>lessequal</key>
@@ -592,10 +600,14 @@
     <string>uni00A_D_.glif</string>
     <key>uni00B5</key>
     <string>uni00B_5.glif</string>
+    <key>uni02B3</key>
+    <string>uni02B_3.glif</string>
     <key>uni02BC</key>
     <string>uni02B_C_.glif</string>
     <key>uni02C9</key>
     <string>uni02C_9.glif</string>
+    <key>uni02E2</key>
+    <string>uni02E_2.glif</string>
     <key>uni0302</key>
     <string>uni0302.glif</string>
     <key>uni0304</key>
@@ -628,6 +640,14 @@
     <string>uni0472.glif</string>
     <key>uni0473</key>
     <string>uni0473.glif</string>
+    <key>uni1D43</key>
+    <string>uni1D_43.glif</string>
+    <key>uni1D49</key>
+    <string>uni1D_49.glif</string>
+    <key>uni1D52</key>
+    <string>uni1D_52.glif</string>
+    <key>uni1D58</key>
+    <string>uni1D_58.glif</string>
     <key>uni2010</key>
     <string>uni2010.glif</string>
     <key>uni2116</key>

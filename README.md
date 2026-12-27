@@ -36,6 +36,10 @@ original brief. `wdth` = mean advance of A–Z a–z 0–9 relative to each grou
 * Glyph-set gaps closed: soft hyphen, U+2010, U+02C9, U+2215/2044, U+2219 copied between weights.
 * New glyphs (all masters, components + anchors): 21 combining marks, ~50 precomposed letters (macron/tilde/dot-below vowels, caron,
   ogonek, …), ʼ U+02BC, Ꞌ U+A78B, ꞌ U+A78C, Ɨ ɨ Ʉ ʉ. Features: `ccmp` (i→dotless before marks), `liga`, `kern`, `mark`, `mkmk`.
+* **Asturian (`ast`, ALLA)**: Ḥ ḥ Ḷ ḷ (U+1E24/25/36/37, base + `dotbelowcomb` on the `bottom` anchor) and the *lletres volaes* ᵃ ᵉ ᵒ ʳ ˢ ᵘ
+  (U+1D43 U+1D49 U+1D52 U+02B3 U+02E2 U+1D58). The superiors are redrawn per master with measured optical compensation (stem 65–75 % kept,
+  hairlines more, open counters/apertures/ink traps, overshoot, looser sidebearings), not scaled; `º ª` are components of `ᵒ ᵃ`.
+  Per-master percentages: `documentation/ast-compensation.md`; build `scripts/build_asturian.py`; checks `scripts/test_asturian.py`.
 * Metrics unified (ascender 718, descender −282, cap 718, x 524, typo = hhea, lineGap 0, win 977/282, USE_TYPO_METRICS).
 
 ## Open points

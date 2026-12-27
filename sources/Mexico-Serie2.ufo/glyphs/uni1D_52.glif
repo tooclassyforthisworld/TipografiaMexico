@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1D52" format="2">
+  <advance width="390"/>
+  <unicode hex="1D52"/>
+  <outline>
+    <contour>
+      <point x="347" y="560" type="curve" smooth="yes"/>
+      <point x="347" y="673"/>
+      <point x="272" y="728"/>
+      <point x="195" y="728" type="curve" smooth="yes"/>
+      <point x="111" y="728"/>
+      <point x="43" y="673"/>
+      <point x="43" y="560" type="curve" smooth="yes"/>
+      <point x="43" y="435"/>
+      <point x="113" y="392"/>
+      <point x="195" y="392" type="curve" smooth="yes"/>
+      <point x="273" y="392"/>
+      <point x="348" y="436"/>
+    </contour>
+    <contour>
+      <point x="258" y="561" type="curve" smooth="yes"/>
+      <point x="258" y="496"/>
+      <point x="243" y="478"/>
+      <point x="194" y="478" type="curve" smooth="yes"/>
+      <point x="148" y="478"/>
+      <point x="133" y="497"/>
+      <point x="133" y="559" type="curve" smooth="yes"/>
+      <point x="133" y="627"/>
+      <point x="148" y="642"/>
+      <point x="194" y="642" type="curve" smooth="yes"/>
+      <point x="241" y="641"/>
+      <point x="258" y="627"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelow" format="2">
+  <advance width="213"/>
+  <unicode hex="1E37"/>
+  <anchor x="113.5" y="854.9706256925532" name="top"/>
+  <anchor x="165.56" y="-20" name="ogonek"/>
+  <anchor x="113.5" y="-237" name="bottom"/>
+  <outline>
+    <component base="l"/>
+    <component base="dotbelowcomb" xOffset="113.5" yOffset="-80"/>
+  </outline>
+</glyph>

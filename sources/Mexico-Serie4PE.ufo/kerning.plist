@@ -3193,6 +3193,17 @@
       <key>ydieresis</key>
       <integer>-15</integer>
     </dict>
+    <key>eight</key>
+    <dict>
+      <key>ordmasculine</key>
+      <integer>10</integer>
+      <key>uni1D49</key>
+      <integer>10</integer>
+      <key>uni1D52</key>
+      <integer>10</integer>
+      <key>uni1D58</key>
+      <integer>10</integer>
+    </dict>
     <key>f</key>
     <dict>
       <key>N</key>
@@ -3649,6 +3660,10 @@
       <integer>-35</integer>
       <key>one</key>
       <integer>-95</integer>
+      <key>ordfeminine</key>
+      <integer>15</integer>
+      <key>ordmasculine</key>
+      <integer>20</integer>
       <key>period</key>
       <integer>-125</integer>
       <key>seven</key>
@@ -3659,6 +3674,18 @@
       <integer>-35</integer>
       <key>two</key>
       <integer>-35</integer>
+      <key>uni02B3</key>
+      <integer>20</integer>
+      <key>uni02E2</key>
+      <integer>15</integer>
+      <key>uni1D43</key>
+      <integer>15</integer>
+      <key>uni1D49</key>
+      <integer>15</integer>
+      <key>uni1D52</key>
+      <integer>20</integer>
+      <key>uni1D58</key>
+      <integer>25</integer>
       <key>zero</key>
       <integer>-55</integer>
     </dict>
@@ -4053,10 +4080,26 @@
       <integer>-75</integer>
       <key>hyphen</key>
       <integer>-95</integer>
+      <key>ordfeminine</key>
+      <integer>20</integer>
+      <key>ordmasculine</key>
+      <integer>35</integer>
       <key>period</key>
       <integer>-190</integer>
       <key>six</key>
       <integer>-40</integer>
+      <key>uni02B3</key>
+      <integer>35</integer>
+      <key>uni02E2</key>
+      <integer>25</integer>
+      <key>uni1D43</key>
+      <integer>20</integer>
+      <key>uni1D49</key>
+      <integer>35</integer>
+      <key>uni1D52</key>
+      <integer>35</integer>
+      <key>uni1D58</key>
+      <integer>40</integer>
     </dict>
     <key>space</key>
     <dict>
@@ -4136,6 +4179,23 @@
       <key>ugrave</key>
       <integer>-25</integer>
     </dict>
+    <key>two</key>
+    <dict>
+      <key>ordfeminine</key>
+      <integer>15</integer>
+      <key>ordmasculine</key>
+      <integer>15</integer>
+      <key>uni02B3</key>
+      <integer>15</integer>
+      <key>uni1D43</key>
+      <integer>15</integer>
+      <key>uni1D49</key>
+      <integer>15</integer>
+      <key>uni1D52</key>
+      <integer>15</integer>
+      <key>uni1D58</key>
+      <integer>20</integer>
+    </dict>
     <key>u</key>
     <dict>
       <key>v</key>
@@ -4190,6 +4250,13 @@
       <integer>-20</integer>
       <key>ydieresis</key>
       <integer>-20</integer>
+    </dict>
+    <key>uni1D58</key>
+    <dict>
+      <key>uni02B3</key>
+      <integer>10</integer>
+      <key>uni1D58</key>
+      <integer>10</integer>
     </dict>
     <key>v</key>
     <dict>
@@ -4607,6 +4674,22 @@
     <dict>
       <key>one</key>
       <integer>-55</integer>
+      <key>ordfeminine</key>
+      <integer>25</integer>
+      <key>ordmasculine</key>
+      <integer>25</integer>
+      <key>uni02B3</key>
+      <integer>30</integer>
+      <key>uni02E2</key>
+      <integer>15</integer>
+      <key>uni1D43</key>
+      <integer>25</integer>
+      <key>uni1D49</key>
+      <integer>25</integer>
+      <key>uni1D52</key>
+      <integer>25</integer>
+      <key>uni1D58</key>
+      <integer>25</integer>
       <key>zero</key>
       <integer>40</integer>
     </dict>
