@@ -398,6 +398,8 @@
     <string>integral.glif</string>
     <key>istroke</key>
     <string>istroke.glif</string>
+    <key>istroke.dotless</key>
+    <string>istroke.dotless.glif</string>
     <key>itilde</key>
     <string>itilde.glif</string>
     <key>j</key>

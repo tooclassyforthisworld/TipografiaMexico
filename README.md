@@ -29,8 +29,8 @@ original brief. `wdth` = mean advance of A–Z a–z 0–9 relative to each grou
 ## What was done to the sources
 * OTF (CFF) → UFO 3, 10 masters, cubic outlines kept. `scripts/normalize_masters.py` + `harmonize_masters.py` align contour order,
   direction, start points and node structure (inserting nodes by exact curve splitting where a master had fewer).
-  `fontTools.varLib.interpolatable` reports **no structural problem** on all exportable glyphs; the only remaining
-  warning is *underweight* on the dot accents (Bold dot is square, Regular is round: midpoint area ≈ 87 %).
+  `fontTools.varLib.interpolatable` reports **no structural problem** on all exportable glyphs; the dot accents (`dotaccent`,
+  `dotaccentcomb`, `dotbelowcomb`) were square in the Bold masters and are now the same squircle as the `i` dot in every weight.
 * Source defects repaired: `minus`, hyphens, `macron`, `fraction` (intermediates were skewed/misaligned), three glyphs empty
   in intermediate masters (`Ocircumflex`, `ordfeminine`, `№`) and **Bold `á`** (base `a` shrunken/displaced in Serie1.5–3).
 * Glyph-set gaps closed: soft hyphen, U+2010, U+02C9, U+2215/2044, U+2219 copied between weights.
@@ -41,6 +41,7 @@ original brief. `wdth` = mean advance of A–Z a–z 0–9 relative to each grou
   hairlines more, open counters/apertures/ink traps, overshoot, looser sidebearings), not scaled; `º ª` are components of `ᵒ ᵃ`.
   Per-master percentages: `documentation/ast-compensation.md`; build `scripts/build_asturian.py`; checks `scripts/test_asturian.py`.
 * Digit spacing evened out in all masters (the sources had irregular sidebearings and, in Bold, colliding pairs such as `01`, `12`, `71`, `1.5`): flat sides = 0.43 × stem, curved/open sides by measured openness, pair kerning recomputed. Details: `documentation/digit-spacing.md`; `scripts/fix_digit_spacing.py`, `scripts/test_digits.py`.
+* Saltillos Ꞌ ꞌ are drawn as the stem of the `!` without its dot (same taper and node order, shortened; width tied to each master's stem), not as the quoteright; ʼ U+02BC stays an apostrophe. `ɨ` carries the `i` dot; `istroke.dotless` replaces it before a mark above (`ccmp`). `scripts/fix_dots_saltillo_istroke.py`.
 * Metrics unified (ascender 718, descender −282, cap 718, x 524, typo = hhea, lineGap 0, win 977/282, USE_TYPO_METRICS).
 
 ## Open points
@@ -50,7 +51,7 @@ original brief. `wdth` = mean advance of A–Z a–z 0–9 relative to each grou
 2. Not exported (incompatible or one-weight-only): `arrowD2–D5`, `estimate`, and Bold-only `ß þ π Ѳ ѳ` (listed in `public.skipExportGlyphs`).
 3. Upstream `MEXICOSerie3_Espaciado_dígitos_1_y_á_corregidos.ttf` makes the digits tabular (advance 520); it exists for Serie3 only, so it
    was **not** merged (it would break the width axis). Only its `á` fix was reproduced for all Bold masters.
-4. Saltillos/ʼ reuse the quoteright design; the ogonek on ǫ sits slightly detached; accents show ≤ 22 u non-linearity
+4. The ogonek on ǫ sits slightly detached; accents show ≤ 22 u non-linearity
    (`documentation/residual-deviations.txt`). These are design reviews, not build errors.
 5. `fontbakery` was not run.
 

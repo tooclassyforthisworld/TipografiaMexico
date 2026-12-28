@@ -82,6 +82,7 @@
       <string>imacron</string>
       <string>icaron</string>
       <string>istroke</string>
+      <string>istroke.dotless</string>
     </array>
     <key>public.kern1.e</key>
     <array>
@@ -247,6 +248,7 @@
       <string>icaron</string>
       <string>idotbelow</string>
       <string>istroke</string>
+      <string>istroke.dotless</string>
     </array>
     <key>public.kern2.e</key>
     <array>

@@ -4,7 +4,7 @@
   <unicode hex="1E37"/>
   <anchor x="147.5" y="858" name="top"/>
   <anchor x="212.48" y="-20" name="ogonek"/>
-  <anchor x="147.5" y="-235" name="bottom"/>
+  <anchor x="147.5" y="-273" name="bottom"/>
   <outline>
     <component base="l"/>
     <component base="dotbelowcomb" xOffset="147.5" yOffset="-80"/>

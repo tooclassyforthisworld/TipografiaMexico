@@ -8,6 +8,8 @@ feature ccmp {
     # an i carrying a mark above loses its dot (otherwise the mark would sit on top of the dot)
     sub i' @MarkAbove by dotlessi;
     sub i' @MarkBelow @MarkAbove by dotlessi;
+    sub istroke' @MarkAbove by istroke.dotless;
+    sub istroke' @MarkBelow @MarkAbove by istroke.dotless;
 } ccmp;
 
 feature liga {

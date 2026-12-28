@@ -4,8 +4,8 @@
 * combining marks (U+0300.., generated from the family's own spacing accents, zero width, with anchors)
 * `top` / `bottom` / `ogonek` anchors on base letters, measured per master from the outlines
 * composite glyphs (UFO components) for every spec character that decomposes into base + supported marks
-* modifier apostrophe U+02BC, saltillos U+A78B / U+A78C (re-using the quoteright design)
-* barred letters U+0197 U+0268 U+0244 U+0289 (base outline + a bar sized per master)
+* modifier apostrophe U+02BC, saltillos U+A78B / U+A78C (first built from the quoteright; redrawn as the `!` stem by fix_dots_saltillo_istroke.py)
+* barred letters U+0197 U+0268 U+0244 U+0289 (base outline + a bar sized per master; ɨ later given its dot by fix_dots_saltillo_istroke.py)
 * a new features.fea (liga, ccmp); kerning stays in the UFO so it interpolates.
 
 Everything is computed from each master's own outlines, so structure stays identical across masters.
