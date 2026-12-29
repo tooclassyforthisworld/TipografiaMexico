@@ -4,32 +4,32 @@
   <unicode hex="00FC"/>
   <outline>
     <contour>
-      <point x="204" y="688" type="curve" smooth="yes"/>
-      <point x="204" y="738"/>
-      <point x="172" y="757"/>
-      <point x="137" y="757" type="curve" smooth="yes"/>
-      <point x="98" y="757"/>
-      <point x="69" y="738"/>
-      <point x="69" y="688" type="curve" smooth="yes"/>
-      <point x="69" y="635"/>
-      <point x="100" y="620"/>
-      <point x="137" y="620" type="curve" smooth="yes"/>
-      <point x="173" y="620"/>
-      <point x="204" y="636"/>
+      <point x="210" y="688" type="curve" smooth="yes"/>
+      <point x="210" y="738"/>
+      <point x="178" y="757"/>
+      <point x="143" y="757" type="curve" smooth="yes"/>
+      <point x="104" y="757"/>
+      <point x="75" y="738"/>
+      <point x="75" y="688" type="curve" smooth="yes"/>
+      <point x="75" y="635"/>
+      <point x="106" y="620"/>
+      <point x="143" y="620" type="curve" smooth="yes"/>
+      <point x="179" y="620"/>
+      <point x="210" y="636"/>
     </contour>
     <contour>
-      <point x="434" y="688" type="curve" smooth="yes"/>
-      <point x="434" y="738"/>
-      <point x="402" y="757"/>
-      <point x="367" y="757" type="curve" smooth="yes"/>
-      <point x="328" y="757"/>
-      <point x="299" y="738"/>
-      <point x="299" y="688" type="curve" smooth="yes"/>
-      <point x="299" y="635"/>
-      <point x="330" y="620"/>
-      <point x="367" y="620" type="curve" smooth="yes"/>
-      <point x="403" y="620"/>
-      <point x="434" y="636"/>
+      <point x="440" y="688" type="curve" smooth="yes"/>
+      <point x="440" y="738"/>
+      <point x="408" y="757"/>
+      <point x="373" y="757" type="curve" smooth="yes"/>
+      <point x="334" y="757"/>
+      <point x="305" y="738"/>
+      <point x="305" y="688" type="curve" smooth="yes"/>
+      <point x="305" y="635"/>
+      <point x="336" y="620"/>
+      <point x="373" y="620" type="curve" smooth="yes"/>
+      <point x="409" y="620"/>
+      <point x="440" y="636"/>
     </contour>
     <contour>
       <point x="324" y="39" type="curve"/>
