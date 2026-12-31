@@ -1,3 +1,5 @@
 # Authors
 # Original typeface: Tipografia Mexico (MEXICO Serie 1, 1.5, 2, 2.5, 3, 4PA-4PE)
 Sergio Nunez Guzman (uevo, uevo.mx) - original design, for SICT/SEDATU
+# Reference: Manual de senalizacion y dispositivos para el control del transito (SICT)
+# https://micrs.sct.gob.mx/images/DireccionesGrales/DGST/Manuales/Manual_de_se%C3%B1alizaci%C3%B3n_y_dispositivos_para_el_control_de_transito/Manual_se%C3%B1alizacion.pdf

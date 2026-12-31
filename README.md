@@ -1,60 +1,89 @@
-<p align="center"><img src="documentation/banner.png" alt="Tipografía México: variable font with weight and width axes, shown on signage-colour panels with representative glyphs" width="100%"></p>
+<p align="center"><img src="documentation/banner.png" alt="Tipografía México: fuente variable con ejes de peso y ancho, con letras nuevas (Ő Ʒ ẞ Ⱥ Ơ ₲ Ĵ ₿) y cifras en los colores de la señalización" width="100%"></p>
 
-# Mexico — variable version of Tipografía México
+# Tipografía México · versión variable
 
-Two-axis variable font (`wght` 400–700, `wdth` 90.8–109.1) built from the ten static masters of
-[tooclassyforthisworld/TipografiaMexico](https://github.com/tooclassyforthisworld/TipografiaMexico) (SICT/SEDATU highway
-signage, design Sergio Núñez Guzmán / uevo). Sources are UFO 3 + designspace, editable in Fontra; the layout follows the
-standard font-project layout.
+La tipografía de la **señalización carretera de México**, ahora en una sola fuente variable con dos ejes: **peso** (400 → 700) y **ancho** (90.8 → 109.1). Un solo archivo, todas las series, y cualquier punto intermedio.
 
+Es el trabajo de diseño de **Sergio Núñez Guzmán ([uevo](https://uevo.mx))** para la **SICT** y la **SEDATU**, convertido a fuente variable, corregido y ampliado para que sirva también en texto corrido, mapas, interfaces y todas las lenguas de México.
+
+## ¿Por qué una fuente variable?
+
+* **Un solo archivo en lugar de diez.** Las series 1, 1.5, 2, 2.5, 3 (negrita) y 4PA–4PE (regular) caben en `Mexico[wdth,wght].ttf`; la web carga una sola descarga.
+* **Cualquier peso y ancho entre las series.** ¿Un rótulo que no cabe en su tablero? Comprime el ancho un poco, sin salirte del diseño original. ¿Peso 550? También existe.
+* **Ancho que se adapta al espacio.** Sirve para nombres largos de poblaciones en una señal de dimensiones fijas, o para que un texto llene su columna sin deformar las letras.
+* **Una sola tipografía para todo.** Negrita para destinos y regular para leyendas secundarias, de la misma familia y con las mismas proporciones.
+* **Fuentes abiertas y editables.** Las fuentes están en UFO 3 + designspace y se editan con [Fontra](https://fontra.xyz) o con cualquier editor moderno; todo lo que se agregó está dibujado en los masters, no generado al vuelo.
+
+```css
+@font-face {
+  font-family: "Mexico";
+  src: url("Mexico[wdth,wght].ttf") format("truetype");
+  font-weight: 400 700;
+  font-stretch: 90.8% 109.1%;
+}
+h1 { font-family: "Mexico"; font-weight: 700; font-stretch: 95%; }
+.leyenda { font-family: "Mexico"; font-weight: 400; font-stretch: 109%; }
 ```
-sources/   Mexico.designspace, config.yaml, Mexico-Serie*.ufo (10 masters), original/ (untouched upstream files)
-fonts/     variable/Mexico[wdth,wght].ttf, ttf/ and otf/ (6 static instances: Condensed/Regular/Extended x Regular/Bold)
-scripts/   reproducible pipeline (see below)      documentation/  banner, coverage and deviation reports
-```
-Rebuild: `bash scripts/build.sh` (needs `gftools`, `fontmake`, `ufoLib2`).
 
-## Design space (measured, not assumed)
-| Master | wght | wdth | | Master | wght | wdth |
+También hay seis instancias estáticas listas para usar (Condensed, Regular y Extended, en Regular y Bold) en `fonts/ttf` y `fonts/otf`.
+
+## Qué se corrigió
+
+Las fuentes originales tenían detalles que sólo se notan al usarlas en serio. Esto es lo que se arregló:
+
+* **Cifras parejas.** El 5 y el 7 eran más bajos que el resto (698 contra 718 de las mayúsculas) y las redondas no tenían el ajuste óptico correcto. Ahora todas las cifras planas llegan a la altura de mayúscula y las redondas sobresalen lo mismo que la `O`. Además se corrigieron sus márgenes laterales y los pares que chocaban en negrita (`01`, `12`, `71`, `1.5`).
+* **Acentos y puntos centrados.** Los puntos de `i`, `j` y de los acentos eran cuadrados en negrita; ahora son los mismos cuadrados redondeados en todos los pesos. La diéresis de las letras ya dibujadas (ä, ë, ï, ö, ü) se centra sobre la letra, y el acento de Ĵ ĵ ǰ se centra sobre el trazo.
+* **`á` en negrita:** la `a` base se había encogido y desplazado en las series intermedias; se reparó.
+* **Glifos rotos en series intermedias:** `minus`, guiones, `macron` y `fraction` estaban sesgados o desalineados, y `Ô`, `ª` y `№` estaban vacíos. Todo corregido.
+* **Saltillos Ꞌ ꞌ** dibujados con el cuerpo del signo `!` sin su punto, no como una comilla; **ɨ** con su punto.
+* **Métricas unificadas:** una sola altura de ascendente, descendente y mayúscula en todos los masters, y espacio vertical suficiente para que los acentos apilados no se recorten.
+* **Compatibilidad entre masters verificada:** la interpolación no reporta ningún problema estructural y las instancias intermedias no se salen del rango de las esquinas.
+
+## Más caracteres: de 322 a 960
+
+La fuente original cubría lo básico del español. Ahora cubre:
+
+* **Todos los conjuntos latinos de Google Fonts al 95–100 %** (núcleo, vietnamita y africano básico al 100 %) y **102 de los 185 caracteres** de la especificación [tm-Latin-MX](https://github.com/Typemade/tm-Latin-MX) para las lenguas indígenas de México.
+* **Letras con acento apilado** (`ccmp` + anclas): se pueden escribir, por ejemplo, vocales con tilde y punto inferior, y acentos dobles agudo y grave construidos con los acentos propios de la familia.
+* **Asturiano** (ḥ ḷ y *lletres volaes* ᵃ ᵉ ᵒ ʳ ˢ ᵘ, con compensación óptica medida por master).
+* **Letras especiales:** Ʒ ʒ, ẞ, Ơ ơ Ư ư, Ⱥ Ⱦ Ȼ, ð þ ŋ ə ƀ, letras barradas y de IPA.
+* **Símbolos:** flechas (tomadas de las propias de la familia), fracciones, superíndices y subíndices, formas geométricas y monedas (₲ ฿ ₿ con las muescas del signo de dólar).
+
+Detalles, métodos y lo que falta: [`documentation/latin-coverage.md`](documentation/latin-coverage.md), [`documentation/latin-coverage-table.md`](documentation/latin-coverage-table.md) y [`documentation/tm-Latin-MX-coverage.md`](documentation/tm-Latin-MX-coverage.md).
+
+## Espacio de diseño
+
+| Master | peso | ancho | | Master | peso | ancho |
 |---|---|---|---|---|---|---|
 | Serie1 | 700 | 109.1 | | Serie4PA | 400 | 109.1 |
 | Serie1.5 | 700 | 104.6 | | Serie4PB | 400 | 104.6 |
-| Serie2 | 700 | 100 | | **Serie4PC (default)** | **400** | **100** |
+| Serie2 | 700 | 100 | | **Serie4PC (por omisión)** | **400** | **100** |
 | Serie2.5 | 700 | 95.4 | | Serie4PD | 400 | 95.4 |
 | Serie3 | 700 | 90.8 | | Serie4PE | 400 | 90.8 |
 
-**Serie1 is the widest and Serie3 the most condensed** (H advance 750 → 534; 4PA → 4PE: 548 → 462), the opposite of the
-original brief. `wdth` = mean advance of A–Z a–z 0–9 relative to each group's middle master, averaged over both groups.
+La **Serie1 es la más ancha y la Serie3 la más condensada**. Los valores de `wdth` salen de medir el avance medio de A–Z a–z 0–9 de cada master, no de suponerlo.
 
-## What was done to the sources
-* OTF (CFF) → UFO 3, 10 masters, cubic outlines kept. `scripts/normalize_masters.py` + `harmonize_masters.py` align contour order,
-  direction, start points and node structure (inserting nodes by exact curve splitting where a master had fewer).
-  `fontTools.varLib.interpolatable` reports **no structural problem** on all exportable glyphs; the dot accents (`dotaccent`,
-  `dotaccentcomb`, `dotbelowcomb`) were square in the Bold masters and are now the same squircle as the `i` dot in every weight.
-* Source defects repaired: `minus`, hyphens, `macron`, `fraction` (intermediates were skewed/misaligned), three glyphs empty
-  in intermediate masters (`Ocircumflex`, `ordfeminine`, `№`) and **Bold `á`** (base `a` shrunken/displaced in Serie1.5–3).
-* Glyph-set gaps closed: soft hyphen, U+2010, U+02C9, U+2215/2044, U+2219 copied between weights.
-* New glyphs (all masters, components + anchors): 21 combining marks, ~50 precomposed letters (macron/tilde/dot-below vowels, caron,
-  ogonek, …), ʼ U+02BC, Ꞌ U+A78B, ꞌ U+A78C, Ɨ ɨ Ʉ ʉ. Features: `ccmp` (i→dotless before marks), `liga`, `kern`, `mark`, `mkmk`.
-* **Asturian (`ast`, ALLA)**: Ḥ ḥ Ḷ ḷ (U+1E24/25/36/37, base + `dotbelowcomb` on the `bottom` anchor) and the *lletres volaes* ᵃ ᵉ ᵒ ʳ ˢ ᵘ
-  (U+1D43 U+1D49 U+1D52 U+02B3 U+02E2 U+1D58). The superiors are redrawn per master with measured optical compensation (stem 65–75 % kept,
-  hairlines more, open counters/apertures/ink traps, overshoot, looser sidebearings), not scaled; `º ª` are components of `ᵒ ᵃ`.
-  Per-master percentages: `documentation/ast-compensation.md`; build `scripts/build_asturian.py`; checks `scripts/test_asturian.py`.
-* Digit spacing evened out in all masters (the sources had irregular sidebearings and, in Bold, colliding pairs such as `01`, `12`, `71`, `1.5`): flat sides = 0.43 × stem, curved/open sides by measured openness, pair kerning recomputed. Details: `documentation/digit-spacing.md`; `scripts/fix_digit_spacing.py`, `scripts/test_digits.py`.
-* Digit heights unified in all masters: flat-topped 1 4 5 7 sit on the cap height (718), round tops and bottoms overshoot by exactly what `O` overshoots in that master (previously 1 4 at 710, 5 7 at 698, round digits −11…−23 below the baseline and no overshoot on top). `scripts/fix_digit_heights.py`.
-* Saltillos Ꞌ ꞌ are drawn as the stem of the `!` without its dot (same taper and node order, shortened; width tied to each master's stem), not as the quoteright; ʼ U+02BC stays an apostrophe. `ɨ` carries the `i` dot; `istroke.dotless` replaces it before a mark above (`ccmp`). `scripts/fix_dots_saltillo_istroke.py`.
-* **Extended Latin coverage: 322 → 960 code points** — all Google Fonts Latin sets at 95.5–100 % (Core, Vietnamese, PriAfrican 100 %; African 98.6 %), 102 of 185 tm-Latin-MX characters. Precomposed letters, combining marks with stacking, African/IPA letters, Ʒ ẞ ð þ ŋ ə ƀ, fractions, superiors/inferiors, arrows (from the family's own `arrow1`–`5`), shapes, currency. All new glyphs are in the UFOs. Method, list of glyphs and what is not supported: `documentation/latin-coverage.md`; build `scripts/build_latin_coverage.py`; checks `scripts/test_latin_coverage.py`.
-* Metrics unified (ascender 718, descender −282, cap 718, x 524, typo = hhea, lineGap 0, win 1210/500 so stacked marks do not clip, USE_TYPO_METRICS).
+## Estructura del repositorio
 
-## Open points
-1. **tm-Latin-MX is partly covered**: 102 of 185 spec characters with a Unicode value (`documentation/tm-Latin-MX-coverage.md`). The
-   rest are mostly small capitals, Greek-derived letters, affricate ligatures and tack/ring diacritics. `locl` is not implemented
-   (no language-specific alternates exist). Not supported from the Google Fonts sets: ₪ ₹ ₼ ₾ ℮ ɤ Ɤ Ʝ Ꞵ ꞵ Ꞷ ꞷ ᶿ ᶶ (`documentation/latin-coverage.md`).
-2. Not exported (incompatible or one-weight-only): `arrowD2–D5`, `estimate`, and Bold-only `Ѳ ѳ` (listed in `public.skipExportGlyphs`).
-3. Upstream `MEXICOSerie3_Espaciado_dígitos_1_y_á_corregidos.ttf` makes the digits tabular (advance 520); it exists for Serie3 only, so it
-   was **not** merged (it would break the width axis). Only its `á` fix was reproduced for all Bold masters.
-4. The ogonek on ǫ sits slightly detached; accents show ≤ 22 u non-linearity
-   (`documentation/residual-deviations.txt`). These are design reviews, not build errors.
-5. `fontbakery` was not run.
+```
+sources/        Mexico.designspace, config.yaml, 10 masters Mexico-Serie*.ufo, original/ (archivos originales intactos)
+fonts/          variable/Mexico[wdth,wght].ttf · ttf/ y otf/ (6 instancias)
+scripts/        el proceso completo, reproducible
+documentation/  banner, informes de cobertura y de compensación óptica
+```
 
-Character-set reference: Typemade/tm-Latin-MX (MIT).
+Para reconstruir: `bash scripts/build.sh` (necesita `gftools`, `fontmake` y `ufoLib2`). Los scripts de comprobación son `scripts/test_latin_coverage.py`, `test_asturian.py` y `test_digits.py`. El banner se regenera con `scripts/render_banner.py`.
+
+## Pendientes
+
+1. De la especificación tm-Latin-MX faltan sobre todo versalitas, letras de origen griego, ligaduras de africadas y diacríticos de anillo y de "tachuela". Tampoco están ₪ ₹ ₼ ₾ ℮ ɤ Ɤ Ʝ Ꞵ ꞵ Ꞷ ꞷ ᶿ ᶶ. No hay alternos por idioma (`locl`).
+2. Quedaron fuera de la exportación las flechas `arrowD2–D5`, `estimate` y `Ѳ ѳ`, que sólo existían en un peso.
+3. Los acentos tienen una no linealidad máxima de 22 unidades entre masters ([`documentation/residual-deviations.txt`](documentation/residual-deviations.txt)); es una revisión de diseño, no un error de compilación.
+4. No se ha corrido `fontbakery`.
+
+## Créditos
+
+* **Diseño original de la tipografía:** Sergio Núñez Guzmán ([uevo](https://uevo.mx)), para la **Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)** y la **Secretaría de Desarrollo Agrario, Territorial y Urbano (SEDATU)**. Repositorio de partida: [tooclassyforthisworld/TipografiaMexico](https://github.com/tooclassyforthisworld/TipografiaMexico).
+* **Referencia normativa y de uso:** el [*Manual de señalización y dispositivos para el control del tránsito en calles y carreteras*](https://micrs.sct.gob.mx/images/DireccionesGrales/DGST/Manuales/Manual_de_se%C3%B1alizaci%C3%B3n_y_dispositivos_para_el_control_de_transito/Manual_se%C3%B1alizacion.pdf) (SICT, Dirección General de Servicios Técnicos). Es la referencia de uso de esta tipografía en señales; el banner se inspira en la paleta de sus placas.
+* **Conjunto de caracteres de referencia:** [Typemade/tm-Latin-MX](https://github.com/Typemade/tm-Latin-MX) (MIT).
+* **Conversión a fuente variable, correcciones y ampliación de cobertura:** Adolfo ([tooclassyforthisworld](https://github.com/tooclassyforthisworld)), con Claude (Anthropic), diciembre de 2026.

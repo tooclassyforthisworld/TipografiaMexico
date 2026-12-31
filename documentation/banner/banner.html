@@ -1,6 +1,7 @@
 <!doctype html>
+<html lang="es">
 <meta charset="utf-8">
-<title>Tipografía México banner</title>
+<title>Tipografía México</title>
 <style>
 @font-face{
   font-family:"Mexico";
@@ -12,11 +13,11 @@
   --brown:#965124; --orange:#F05222; --red:#BD2025; --green:#007150; --ink:#111;
 }
 *{box-sizing:border-box;margin:0}
-html,body{width:1600px;height:720px;background:#0e0e0e;overflow:hidden}
+html,body{width:1600px;height:880px;background:#0e0e0e;overflow:hidden}
 body{font-family:"Mexico",sans-serif;color:var(--ink);font-kerning:normal;
   font-feature-settings:"kern","ccmp","liga";}
-.board{width:1600px;height:720px;padding:14px;display:grid;gap:12px;
-  grid-template-columns:repeat(8,1fr);grid-template-rows:392px 1fr}
+.board{width:1600px;height:880px;padding:14px;display:grid;gap:12px;
+  grid-template-columns:repeat(8,1fr);grid-template-rows:392px 288px 1fr}
 .p{position:relative;border-radius:14px;overflow:hidden}
 .p::after{content:"";position:absolute;inset:9px;border:2.5px solid currentColor;border-radius:8px;opacity:.9;pointer-events:none}
 .v{font-variation-settings:"wght" var(--w),"wdth" var(--d)}
@@ -47,31 +48,37 @@ body{font-family:"Mexico",sans-serif;color:var(--ink);font-kerning:normal;
   font-variation-settings:"wght" 700,"wdth" 100}
 .t .g{display:block;white-space:nowrap}
 .t.n{font-size:150px}
+.dig{display:flex;align-items:center;justify-content:center;font-size:84px;line-height:1;padding-bottom:8px}
+.dig .g{white-space:nowrap;letter-spacing:.04em}
+.dig .lab{position:absolute;left:24px;bottom:16px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;line-height:1;font-variation-settings:"wght" 700,"wdth" 100}
 </style>
 
 <div class="board">
   <section class="p title">
     <div class="ln"><span class="l v" id="l1" style="--w:400;--d:109.1">Tipografía</span></div>
     <div class="ln"><span class="l v" id="l2" style="--w:700;--d:90.8">México</span></div>
-    <div class="sub"><span><b>Variable font</b> · wght × wdth</span><span>UFO 3 · Fontra</span></div>
+    <div class="sub"><span><b>Fuente variable</b> · peso × ancho</span><span>960 caracteres · UFO 3</span></div>
   </section>
 
   <section class="p ladder">
     <div class="cols">
-      <div><div class="h"><span>Bold</span><span>700</span></div><div id="colB"></div></div>
+      <div><div class="h"><span>Negrita</span><span>700</span></div><div id="colB"></div></div>
       <div><div class="h"><span>Regular</span><span>400</span></div><div id="colR"></div></div>
     </div>
   </section>
 
-  <!-- order follows the signage palette -->
-  <section class="p t v" style="background:var(--yellow);--w:700;--d:90.8"><span class="g">Ñ</span><span class="lab">700 · 90.8</span></section>
-  <section class="p t v" style="background:var(--lime);--w:400;--d:109.1"><span class="g">á</span><span class="lab">400 · 109.1</span></section>
-  <section class="p t v" style="background:var(--blue);color:#fff;--w:700;--d:100"><span class="g">Ʉ</span><span class="lab">700 · 100</span></section>
-  <section class="p t v" style="background:var(--white);--w:400;--d:100"><span class="g">¿¡</span><span class="lab">400 · 100</span></section>
-  <section class="p t v" style="background:var(--brown);color:#fff;--w:700;--d:109.1"><span class="g">ō</span><span class="lab">700 · 109.1</span></section>
-  <section class="p t v" style="background:var(--orange);--w:400;--d:90.8"><span class="g">ạ́</span><span class="lab">400 · 90.8</span></section>
-  <section class="p t v" style="background:var(--red);color:#fff;--w:700;--d:100"><span class="g">Kʼ</span><span class="lab">700 · 100</span></section>
-  <section class="p t v" style="background:var(--green);color:#fff;--w:700;--d:95.4"><span class="g">35</span><span class="lab">700 · 95.4</span></section>
+  <!-- new characters, in the signage palette -->
+  <section class="p t v" style="background:var(--yellow);--w:700;--d:90.8"><span class="g">Ő</span><span class="lab">700 · 90.8</span></section>
+  <section class="p t v" style="background:var(--lime);--w:400;--d:109.1"><span class="g">Ʒ</span><span class="lab">400 · 109.1</span></section>
+  <section class="p t v" style="background:var(--blue);color:#fff;--w:700;--d:100"><span class="g">ẞ</span><span class="lab">700 · 100</span></section>
+  <section class="p t v" style="background:var(--white);--w:400;--d:100"><span class="g">Ⱥ</span><span class="lab">400 · 100</span></section>
+  <section class="p t v" style="background:var(--brown);color:#fff;--w:700;--d:109.1"><span class="g">Ơ</span><span class="lab">700 · 109.1</span></section>
+  <section class="p t v" style="background:var(--orange);--w:400;--d:90.8"><span class="g">₲</span><span class="lab">400 · 90.8</span></section>
+  <section class="p t v" style="background:var(--red);color:#fff;--w:700;--d:100"><span class="g">Ĵ</span><span class="lab">700 · 100</span></section>
+  <section class="p t v" style="background:var(--green);color:#fff;--w:700;--d:95.4"><span class="g">₿</span><span class="lab">700 · 95.4</span></section>
+
+  <section class="p dig" style="grid-column:1 / span 4;background:var(--blue);color:#fff"><span class="g v" style="--w:700;--d:100">0123456789</span><span class="lab">Cifras · negrita 700</span></section>
+  <section class="p dig" style="grid-column:5 / span 4;background:var(--yellow)"><span class="g v" style="--w:400;--d:100">0123456789</span><span class="lab">Cifras · regular 400</span></section>
 </div>
 
 <script>
@@ -95,6 +102,10 @@ document.fonts.ready.then(()=>{
   document.querySelectorAll(".t .g").forEach(g=>{
     const t=g.closest(".t"), r=g.getBoundingClientRect(), avail=t.clientWidth-44;
     if(r.width>avail) g.style.fontSize=(170*avail/r.width)+"px";
+  });
+  document.querySelectorAll(".dig .g").forEach(g=>{
+    const t=g.closest(".dig"), avail=t.clientWidth-64; g.style.fontSize="100px";
+    g.style.fontSize=Math.min(86,100*avail/g.getBoundingClientRect().width)+"px";
   });
 });
 </script>
