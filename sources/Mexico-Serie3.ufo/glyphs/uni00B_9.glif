@@ -5,11 +5,11 @@
   <outline>
     <contour>
       <point x="210.2" y="286.0" type="line"/>
-      <point x="210.2" y="719.9" type="line"/>
-      <point x="132.7" y="719.9" type="line"/>
-      <point x="30.0" y="682.7" type="line"/>
-      <point x="48.6" y="617.3" type="line"/>
-      <point x="118.3" y="624.4" type="line"/>
+      <point x="210.2" y="725.1" type="line"/>
+      <point x="132.7" y="725.1" type="line"/>
+      <point x="30.0" y="687.0" type="line"/>
+      <point x="48.6" y="621.1" type="line"/>
+      <point x="118.3" y="628.2" type="line"/>
       <point x="118.3" y="286.0" type="line"/>
     </contour>
   </outline>

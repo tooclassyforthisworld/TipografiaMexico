@@ -5,12 +5,12 @@
   <outline>
     <contour>
       <point x="233.0" y="-125.2" type="line"/>
-      <point x="233.0" y="317.2" type="line"/>
-      <point x="151.4" y="317.2" type="line"/>
-      <point x="30.0" y="299.4" type="line"/>
-      <point x="52.8" y="212.8" type="line"/>
-      <point x="135.5" y="212.8" type="line"/>
-      <point x="135.5" y="-125.2" type="line"/>
+      <point x="233.0" y="322.3" type="line"/>
+      <point x="151.4" y="322.3" type="line"/>
+      <point x="30.0" y="303.9" type="line"/>
+      <point x="52.7" y="216.6" type="line"/>
+      <point x="135.4" y="216.6" type="line"/>
+      <point x="135.4" y="-125.2" type="line"/>
     </contour>
   </outline>
 </glyph>

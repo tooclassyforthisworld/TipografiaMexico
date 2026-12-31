@@ -6,20 +6,20 @@
     <contour>
       <point x="204.5" y="286.0" type="line"/>
       <point x="296.4" y="286.0" type="line"/>
-      <point x="296.4" y="379.3" type="line"/>
-      <point x="353.6" y="379.3" type="line"/>
-      <point x="356.9" y="456.8" type="line"/>
-      <point x="299.1" y="456.8" type="line"/>
-      <point x="296.3" y="719.9" type="line"/>
-      <point x="192.5" y="719.9" type="line"/>
-      <point x="30.0" y="460.3" type="line"/>
-      <point x="48.0" y="379.3" type="line"/>
-      <point x="204.5" y="379.3" type="line"/>
+      <point x="296.4" y="380.3" type="line"/>
+      <point x="353.5" y="380.3" type="line"/>
+      <point x="356.9" y="458.6" type="line"/>
+      <point x="299.1" y="458.6" type="line"/>
+      <point x="296.3" y="725.1" type="line"/>
+      <point x="192.5" y="725.1" type="line"/>
+      <point x="30.0" y="462.2" type="line"/>
+      <point x="48.0" y="380.3" type="line"/>
+      <point x="204.5" y="380.3" type="line"/>
     </contour>
     <contour>
-      <point x="207.3" y="456.8" type="line"/>
-      <point x="111.0" y="456.8" type="line"/>
-      <point x="207.3" y="609.0" type="line"/>
+      <point x="207.3" y="458.6" type="line"/>
+      <point x="110.9" y="458.6" type="line"/>
+      <point x="207.3" y="612.7" type="line"/>
     </contour>
   </outline>
 </glyph>

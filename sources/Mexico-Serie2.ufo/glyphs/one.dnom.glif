@@ -3,12 +3,12 @@
   <advance width="251"/>
   <outline>
     <contour>
-      <point x="221.1" y="-8.2" type="line"/>
-      <point x="221.1" y="429.9" type="line"/>
-      <point x="141.5" y="429.9" type="line"/>
-      <point x="30.0" y="402.6" type="line"/>
-      <point x="50.3" y="326.4" type="line"/>
-      <point x="126.4" y="329.9" type="line"/>
+      <point x="221.0" y="-8.2" type="line"/>
+      <point x="221.0" y="435.1" type="line"/>
+      <point x="141.5" y="435.1" type="line"/>
+      <point x="30.0" y="407.1" type="line"/>
+      <point x="50.2" y="330.2" type="line"/>
+      <point x="126.4" y="333.7" type="line"/>
       <point x="126.4" y="-8.2" type="line"/>
     </contour>
   </outline>

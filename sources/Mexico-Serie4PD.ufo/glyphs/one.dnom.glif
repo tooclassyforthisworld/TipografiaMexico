@@ -3,13 +3,13 @@
   <advance width="221"/>
   <outline>
     <contour>
-      <point x="191.1" y="-8.3" type="line"/>
-      <point x="191.1" y="430.0" type="line"/>
-      <point x="136.3" y="430.0" type="line"/>
-      <point x="30.0" y="408.1" type="line"/>
-      <point x="52.2" y="352.3" type="line"/>
-      <point x="119.4" y="351.7" type="line"/>
-      <point x="119.4" y="-8.3" type="line"/>
+      <point x="191.0" y="-8.3" type="line"/>
+      <point x="191.0" y="435.1" type="line"/>
+      <point x="136.3" y="435.1" type="line"/>
+      <point x="30.0" y="412.6" type="line"/>
+      <point x="52.2" y="356.3" type="line"/>
+      <point x="119.3" y="355.8" type="line"/>
+      <point x="119.3" y="-8.3" type="line"/>
     </contour>
   </outline>
 </glyph>

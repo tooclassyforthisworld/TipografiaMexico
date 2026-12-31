@@ -2,8 +2,8 @@
 <glyph name="uni01EE" format="2">
   <advance width="436"/>
   <unicode hex="01EE"/>
-  <anchor x="214" y="-79" name="bottom"/>
-  <anchor x="352" y="-19" name="ogonek"/>
+  <anchor x="214" y="-67" name="bottom"/>
+  <anchor x="352" y="-7" name="ogonek"/>
   <anchor x="364" y="623" name="horn"/>
   <anchor x="214" y="956" name="top"/>
   <outline>

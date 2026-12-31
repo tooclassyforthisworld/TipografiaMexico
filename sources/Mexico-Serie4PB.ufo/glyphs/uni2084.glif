@@ -6,20 +6,20 @@
     <contour>
       <point x="237.2" y="-124.7" type="line"/>
       <point x="315.2" y="-124.7" type="line"/>
-      <point x="315.2" y="-31.5" type="line"/>
-      <point x="362.4" y="-31.5" type="line"/>
-      <point x="366.2" y="41.7" type="line"/>
-      <point x="315.2" y="41.7" type="line"/>
-      <point x="315.2" y="316.7" type="line"/>
-      <point x="227.3" y="316.7" type="line"/>
-      <point x="30.0" y="42.1" type="line"/>
-      <point x="49.6" y="-31.5" type="line"/>
-      <point x="237.2" y="-31.5" type="line"/>
+      <point x="315.2" y="-30.4" type="line"/>
+      <point x="362.3" y="-30.4" type="line"/>
+      <point x="366.2" y="43.3" type="line"/>
+      <point x="315.2" y="43.3" type="line"/>
+      <point x="315.2" y="321.9" type="line"/>
+      <point x="227.3" y="321.9" type="line"/>
+      <point x="30.0" y="43.8" type="line"/>
+      <point x="49.5" y="-30.4" type="line"/>
+      <point x="237.2" y="-30.4" type="line"/>
     </contour>
     <contour>
-      <point x="240.0" y="41.7" type="line"/>
-      <point x="113.7" y="41.7" type="line"/>
-      <point x="240.4" y="232.8" type="line"/>
+      <point x="240.0" y="43.3" type="line"/>
+      <point x="113.5" y="43.3" type="line"/>
+      <point x="240.4" y="236.9" type="line"/>
     </contour>
   </outline>
 </glyph>
