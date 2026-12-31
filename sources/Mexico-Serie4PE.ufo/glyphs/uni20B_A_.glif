@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni20BA" format="2">
+  <advance width="371"/>
+  <unicode hex="20BA"/>
+  <outline>
+    <contour>
+      <point x="69.2" y="0.0" type="line"/>
+      <point x="331.2" y="0.0" type="line"/>
+      <point x="331.2" y="101.0" type="line"/>
+      <point x="169.2" y="101.0" type="line"/>
+      <point x="169.2" y="718.0" type="line"/>
+      <point x="69.2" y="718.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="87.8" y="206.5" type="line"/>
+      <point x="297.4" y="421.9" type="line"/>
+      <point x="249.6" y="468.4" type="line"/>
+      <point x="40.0" y="253.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

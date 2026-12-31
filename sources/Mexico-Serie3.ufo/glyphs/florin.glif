@@ -2,9 +2,10 @@
 <glyph name="florin" format="2">
   <advance width="556"/>
   <unicode hex="0192"/>
-  <anchor x="251.5" y="799" name="top"/>
-  <anchor x="251.5" y="-270" name="bottom"/>
-  <anchor x="452.52" y="-210" name="ogonek"/>
+  <anchor x="252" y="799" name="top"/>
+  <anchor x="252" y="-270" name="bottom"/>
+  <anchor x="453" y="-210" name="ogonek"/>
+  <anchor x="474" y="611" name="horn"/>
   <outline>
     <contour>
       <point x="341" y="380" type="line"/>

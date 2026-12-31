@@ -2,6 +2,10 @@
 <glyph name="aring" format="2">
   <advance width="475"/>
   <unicode hex="00E5"/>
+  <anchor x="238" y="845" name="top"/>
+  <anchor x="238" y="-85" name="bottom"/>
+  <anchor x="394" y="-25" name="ogonek"/>
+  <anchor x="401" y="414" name="horn"/>
   <outline>
     <contour>
       <point x="339" y="705" type="curve" smooth="yes"/>

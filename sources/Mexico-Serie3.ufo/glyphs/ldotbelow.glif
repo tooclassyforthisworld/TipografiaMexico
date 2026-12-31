@@ -2,11 +2,11 @@
 <glyph name="ldotbelow" format="2">
   <advance width="251"/>
   <unicode hex="1E37"/>
-  <anchor x="140.5" y="859" name="top"/>
-  <anchor x="205.48" y="-20" name="ogonek"/>
-  <anchor x="140.5" y="-273" name="bottom"/>
+  <anchor x="140" y="859" name="top"/>
+  <anchor x="205" y="-20" name="ogonek"/>
+  <anchor x="140" y="-273" name="bottom"/>
   <outline>
     <component base="l"/>
-    <component base="dotbelowcomb" xOffset="140.5" yOffset="-80"/>
+    <component base="dotbelowcomb" xOffset="140.5" yOffset="-80.0"/>
   </outline>
 </glyph>

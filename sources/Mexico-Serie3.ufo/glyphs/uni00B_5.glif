@@ -2,9 +2,10 @@
 <glyph name="uni00B5" format="2">
   <advance width="611"/>
   <unicode hex="00B5"/>
-  <anchor x="258.0" y="594" name="top"/>
-  <anchor x="258.0" y="-267" name="bottom"/>
-  <anchor x="410.0" y="-207" name="ogonek"/>
+  <anchor x="258" y="594" name="top"/>
+  <anchor x="258" y="-267" name="bottom"/>
+  <anchor x="410" y="-207" name="ogonek"/>
+  <anchor x="416" y="406" name="horn"/>
   <outline>
     <contour>
       <point x="322" y="38" type="curve"/>

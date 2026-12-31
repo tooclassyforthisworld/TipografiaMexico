@@ -2,6 +2,10 @@
 <glyph name="egrave" format="2">
   <advance width="481"/>
   <unicode hex="00E8"/>
+  <anchor x="243" y="812" name="top"/>
+  <anchor x="243" y="-73" name="bottom"/>
+  <anchor x="397" y="-13" name="ogonek"/>
+  <anchor x="414" y="451" name="horn"/>
   <outline>
     <contour>
       <point x="320" y="622" type="line"/>

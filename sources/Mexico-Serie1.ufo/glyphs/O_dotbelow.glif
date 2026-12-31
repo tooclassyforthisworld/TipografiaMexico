@@ -2,10 +2,10 @@
 <glyph name="Odotbelow" format="2">
   <advance width="788"/>
   <unicode hex="1ECC"/>
-  <anchor x="387.5079956596453" y="793" name="top"/>
-  <anchor x="644.0140723609758" y="-8" name="ogonek"/>
+  <anchor x="388" y="793" name="top"/>
+  <anchor x="644" y="-8" name="ogonek"/>
   <outline>
     <component base="O"/>
-    <component base="dotbelowcomb" xOffset="387.5079956596453" yOffset="-68"/>
+    <component base="dotbelowcomb" xOffset="387.5079956596453" yOffset="-68.0"/>
   </outline>
 </glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chi" format="2">
+  <advance width="572"/>
+  <unicode hex="03C7"/>
+  <anchor x="286" y="594" name="top"/>
+  <anchor x="286" y="-246" name="bottom"/>
+  <anchor x="473" y="-186" name="ogonek"/>
+  <anchor x="490" y="406" name="horn"/>
+  <outline>
+    <contour>
+      <point x="185.0" y="0.0" type="line"/>
+      <point x="252.0" y="166.0" type="line"/>
+      <point x="311.0" y="0.0" type="line"/>
+      <point x="462.0" y="0.0" type="line"/>
+      <point x="316.0" y="275.0" type="line"/>
+      <point x="457.0" y="532.0" type="line"/>
+      <point x="314.0" y="532.0" type="line"/>
+      <point x="253.0" y="385.0" type="line"/>
+      <point x="191.0" y="532.0" type="line"/>
+      <point x="45.0" y="532.0" type="line"/>
+      <point x="188.0" y="287.0" type="line"/>
+      <point x="40.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="391.4" y="-186.2" type="line"/>
+      <point x="532.4" y="-186.2" type="line"/>
+      <point x="430.5" y="12.0" type="line"/>
+      <point x="289.5" y="12.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

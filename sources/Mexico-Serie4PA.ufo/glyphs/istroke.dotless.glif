@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="istroke.dotless" format="2">
   <advance width="288"/>
-  <anchor x="144.0" y="589.9706256925532" name="top"/>
-  <anchor x="144.0" y="-60" name="bottom"/>
-  <anchor x="183.52" y="0" name="ogonek"/>
+  <anchor x="144" y="590" name="top"/>
+  <anchor x="144" y="-60" name="bottom"/>
+  <anchor x="184" y="0" name="ogonek"/>
   <outline>
     <contour>
       <point x="92.0" y="532" type="line"/>

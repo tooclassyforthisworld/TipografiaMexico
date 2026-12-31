@@ -2,8 +2,8 @@
 <glyph name="amacron" format="2">
   <advance width="538"/>
   <unicode hex="0101"/>
-  <anchor x="264.5" y="-82" name="bottom"/>
-  <anchor x="439.68" y="-22" name="ogonek"/>
+  <anchor x="264" y="-82" name="bottom"/>
+  <anchor x="440" y="-22" name="ogonek"/>
   <outline>
     <component base="a"/>
     <component base="uni0304" xOffset="264.5" yOffset="604.0"/>

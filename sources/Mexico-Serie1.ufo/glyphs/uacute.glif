@@ -2,6 +2,10 @@
 <glyph name="uacute" format="2">
   <advance width="635"/>
   <unicode hex="00FA"/>
+  <anchor x="324" y="812" name="top"/>
+  <anchor x="324" y="-76" name="bottom"/>
+  <anchor x="510" y="-16" name="ogonek"/>
+  <anchor x="524" y="397" name="horn"/>
   <outline>
     <contour>
       <point x="355" y="772" type="line"/>

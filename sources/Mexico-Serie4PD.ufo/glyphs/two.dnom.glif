@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.dnom" format="2">
+  <advance width="326"/>
+  <outline>
+    <contour>
+      <point x="76.5" y="343.8" type="line"/>
+      <point x="95.4" y="357.5"/>
+      <point x="124.2" y="361.8"/>
+      <point x="147.3" y="361.8" type="curve" smooth="yes"/>
+      <point x="190.0" y="361.8"/>
+      <point x="220.0" y="336.2"/>
+      <point x="220.0" y="298.2" type="curve" smooth="yes"/>
+      <point x="220.0" y="271.5"/>
+      <point x="196.7" y="241.6"/>
+      <point x="165.2" y="206.6" type="curve" smooth="yes"/>
+      <point x="30.0" y="58.8" type="line"/>
+      <point x="49.5" y="-8.3" type="line"/>
+      <point x="284.7" y="-8.3" type="line"/>
+      <point x="284.7" y="58.2" type="line"/>
+      <point x="135.5" y="58.2" type="line"/>
+      <point x="233.7" y="169.5" type="line" smooth="yes"/>
+      <point x="267.3" y="207.6"/>
+      <point x="295.9" y="250.7"/>
+      <point x="295.9" y="297.0" type="curve" smooth="yes"/>
+      <point x="295.9" y="370.6"/>
+      <point x="234.8" y="434.1"/>
+      <point x="153.6" y="434.1" type="curve" smooth="yes"/>
+      <point x="122.1" y="434.1"/>
+      <point x="66.3" y="413.4"/>
+      <point x="39.7" y="393.2" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DA4" format="2">
+  <advance width="183"/>
+  <unicode hex="1DA4"/>
+  <outline>
+    <contour>
+      <point x="124.6" y="726.2" type="line"/>
+      <point x="30.0" y="726.2" type="line"/>
+      <point x="30.0" y="494.7" type="line" smooth="yes"/>
+      <point x="30.0" y="437.6"/>
+      <point x="46.0" y="403.5"/>
+      <point x="74.0" y="375.8" type="curve"/>
+      <point x="152.7" y="415.2" type="line"/>
+      <point x="137.4" y="438.5" type="line" smooth="yes"/>
+      <point x="131.8" y="446.2"/>
+      <point x="124.6" y="468.5"/>
+      <point x="124.6" y="491.7" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

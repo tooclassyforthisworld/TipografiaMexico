@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E8B" format="2">
+  <advance width="433"/>
+  <unicode hex="1E8B"/>
+  <anchor x="216" y="-60" name="bottom"/>
+  <anchor x="370" y="0" name="ogonek"/>
+  <anchor x="386" y="437" name="horn"/>
+  <anchor x="216" y="747" name="top"/>
+  <outline>
+    <component base="x"/>
+    <component base="dotaccentcomb" xOffset="216.0" yOffset="590.0"/>
+  </outline>
+</glyph>

@@ -2,8 +2,8 @@
 <glyph name="etilde" format="2">
   <advance width="560"/>
   <unicode hex="1EBD"/>
-  <anchor x="274.5" y="-74.01011303399093" name="bottom"/>
-  <anchor x="466.4" y="-14.010113033990933" name="ogonek"/>
+  <anchor x="274" y="-74" name="bottom"/>
+  <anchor x="466" y="-14" name="ogonek"/>
   <outline>
     <component base="e"/>
     <component base="tildecomb" xOffset="274.5" yOffset="603.9796487630136"/>

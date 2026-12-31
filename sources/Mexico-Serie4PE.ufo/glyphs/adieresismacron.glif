@@ -2,8 +2,8 @@
 <glyph name="adieresismacron" format="2">
   <advance width="452"/>
   <unicode hex="01DF"/>
-  <anchor x="226.5" y="-79" name="bottom"/>
-  <anchor x="367.48" y="-19" name="ogonek"/>
+  <anchor x="226" y="-79" name="bottom"/>
+  <anchor x="367" y="-19" name="ogonek"/>
   <outline>
     <component base="a"/>
     <component base="dieresiscomb" xOffset="226.5" yOffset="604.0"/>

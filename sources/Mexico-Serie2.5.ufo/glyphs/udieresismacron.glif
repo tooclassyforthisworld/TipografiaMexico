@@ -2,11 +2,11 @@
 <glyph name="udieresismacron" format="2">
   <advance width="537"/>
   <unicode hex="01D6"/>
-  <anchor x="274.5" y="-76" name="bottom"/>
-  <anchor x="436.0" y="-16" name="ogonek"/>
+  <anchor x="274" y="-76" name="bottom"/>
+  <anchor x="436" y="-16" name="ogonek"/>
   <outline>
     <component base="u"/>
-    <component base="dieresiscomb" xOffset="274.5" yOffset="593"/>
-    <component base="uni0304" xOffset="274.5" yOffset="770"/>
+    <component base="dieresiscomb" xOffset="274.5" yOffset="593.0"/>
+    <component base="uni0304" xOffset="274.5" yOffset="770.0"/>
   </outline>
 </glyph>

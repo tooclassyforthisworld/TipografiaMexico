@@ -2,8 +2,8 @@
 <glyph name="xdieresis" format="2">
   <advance width="535"/>
   <unicode hex="1E8D"/>
-  <anchor x="266.0" y="-60" name="bottom"/>
-  <anchor x="456.0" y="0" name="ogonek"/>
+  <anchor x="266" y="-60" name="bottom"/>
+  <anchor x="456" y="0" name="ogonek"/>
   <outline>
     <component base="x"/>
     <component base="dieresiscomb" xOffset="266.0" yOffset="590.9767424602526"/>

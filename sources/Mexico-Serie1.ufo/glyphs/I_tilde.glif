@@ -2,10 +2,10 @@
 <glyph name="Itilde" format="2">
   <advance width="304"/>
   <unicode hex="0128"/>
-  <anchor x="152.0" y="-60" name="bottom"/>
-  <anchor x="209.0" y="0" name="ogonek"/>
+  <anchor x="152" y="-60" name="bottom"/>
+  <anchor x="209" y="0" name="ogonek"/>
   <outline>
     <component base="I"/>
-    <component base="tildecomb" xOffset="152.0" yOffset="784"/>
+    <component base="tildecomb" xOffset="152.0" yOffset="784.0"/>
   </outline>
 </glyph>

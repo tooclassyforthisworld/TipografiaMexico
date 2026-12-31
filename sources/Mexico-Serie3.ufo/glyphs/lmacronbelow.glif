@@ -2,10 +2,10 @@
 <glyph name="lmacronbelow" format="2">
   <advance width="251"/>
   <unicode hex="1E3B"/>
-  <anchor x="140.5" y="859" name="top"/>
-  <anchor x="205.48" y="-20" name="ogonek"/>
+  <anchor x="140" y="859" name="top"/>
+  <anchor x="205" y="-20" name="ogonek"/>
   <outline>
     <component base="l"/>
-    <component base="uni0331" xOffset="140.5" yOffset="-80"/>
+    <component base="uni0331" xOffset="140.5" yOffset="-80.0"/>
   </outline>
 </glyph>

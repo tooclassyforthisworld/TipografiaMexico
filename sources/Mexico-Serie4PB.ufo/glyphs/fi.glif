@@ -2,6 +2,10 @@
 <glyph name="fi" format="2">
   <advance width="478"/>
   <unicode hex="FB01"/>
+  <anchor x="229" y="871" name="top"/>
+  <anchor x="229" y="-60" name="bottom"/>
+  <anchor x="388" y="0" name="ogonek"/>
+  <anchor x="406" y="718" name="horn"/>
   <outline>
     <contour>
       <point x="286" y="735" type="line"/>

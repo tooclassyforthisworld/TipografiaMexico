@@ -2,11 +2,11 @@
 <glyph name="hdotbelow" format="2">
   <advance width="606"/>
   <unicode hex="1E25"/>
-  <anchor x="303.5" y="853.9767424602526" name="top"/>
-  <anchor x="480.96" y="0" name="ogonek"/>
-  <anchor x="303.5" y="-253" name="bottom"/>
+  <anchor x="304" y="854" name="top"/>
+  <anchor x="481" y="0" name="ogonek"/>
+  <anchor x="304" y="-253" name="bottom"/>
   <outline>
     <component base="h"/>
-    <component base="dotbelowcomb" xOffset="303.5" yOffset="-60"/>
+    <component base="dotbelowcomb" xOffset="303.5" yOffset="-60.0"/>
   </outline>
 </glyph>

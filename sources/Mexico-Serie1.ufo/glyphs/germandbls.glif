@@ -2,9 +2,10 @@
 <glyph name="germandbls" format="2">
   <advance width="630"/>
   <unicode hex="00DF"/>
-  <anchor x="337.0" y="788.9706256925532" name="top"/>
-  <anchor x="337.0" y="-74" name="bottom"/>
-  <anchor x="530.8" y="-14" name="ogonek"/>
+  <anchor x="337" y="789" name="top"/>
+  <anchor x="337" y="-74" name="bottom"/>
+  <anchor x="531" y="-14" name="ogonek"/>
+  <anchor x="547" y="596" name="horn"/>
   <outline>
     <contour>
       <point x="292" y="-8" type="line"/>

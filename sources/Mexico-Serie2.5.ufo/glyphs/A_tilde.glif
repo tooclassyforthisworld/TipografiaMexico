@@ -2,6 +2,10 @@
 <glyph name="Atilde" format="2">
   <advance width="547"/>
   <unicode hex="00C3"/>
+  <anchor x="271" y="934" name="top"/>
+  <anchor x="271" y="-60" name="bottom"/>
+  <anchor x="463" y="0" name="ogonek"/>
+  <anchor x="481" y="589" name="horn"/>
   <outline>
     <contour>
       <point x="419" y="889" type="line"/>

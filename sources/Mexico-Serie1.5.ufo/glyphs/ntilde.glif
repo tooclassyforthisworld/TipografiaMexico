@@ -2,6 +2,10 @@
 <glyph name="ntilde" format="2">
   <advance width="603"/>
   <unicode hex="00F1"/>
+  <anchor x="298" y="782" name="top"/>
+  <anchor x="298" y="-60" name="bottom"/>
+  <anchor x="476" y="0" name="ogonek"/>
+  <anchor x="487" y="412" name="horn"/>
   <outline>
     <contour>
       <point x="465" y="736" type="line"/>

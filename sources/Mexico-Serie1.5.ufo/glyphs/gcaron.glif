@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gcaron" format="2">
+  <advance width="600"/>
+  <unicode hex="01E7"/>
+  <anchor x="294" y="-330" name="bottom"/>
+  <anchor x="487" y="-270" name="ogonek"/>
+  <anchor x="503" y="412" name="horn"/>
+  <anchor x="294" y="791" name="top"/>
+  <outline>
+    <component base="g"/>
+    <component base="uni030C" xOffset="294.0" yOffset="605.0"/>
+  </outline>
+</glyph>

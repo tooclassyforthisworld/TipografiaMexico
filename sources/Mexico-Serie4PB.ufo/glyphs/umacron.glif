@@ -2,8 +2,8 @@
 <glyph name="umacron" format="2">
   <advance width="493"/>
   <unicode hex="016B"/>
-  <anchor x="249.0" y="-76" name="bottom"/>
-  <anchor x="404.04" y="-16" name="ogonek"/>
+  <anchor x="249" y="-76" name="bottom"/>
+  <anchor x="404" y="-16" name="ogonek"/>
   <outline>
     <component base="u"/>
     <component base="uni0304" xOffset="249.0" yOffset="589.9706256925532"/>

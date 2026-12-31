@@ -13,11 +13,11 @@ from fontTools.designspaceLib import (DesignSpaceDocument, AxisDescriptor, Sourc
 WDTH = {"Serie1": 109.1, "Serie1.5": 104.6, "Serie2": 100.0, "Serie2.5": 95.4, "Serie3": 90.8}
 PAIR = {"Serie1": "Serie4PA", "Serie1.5": "Serie4PB", "Serie2": "Serie4PC", "Serie2.5": "Serie4PD", "Serie3": "Serie4PE"}
 WIDTH_CLASS = {109.1: 6, 104.6: 6, 100.0: 5, 95.4: 4, 90.8: 4}
-SKIP = ["arrowD2", "arrowD3", "arrowD4", "arrowD5", "estimate", "germandbls", "pi", "thorn", "uni0472", "uni0473"]
+SKIP = ["arrowD2", "arrowD3", "arrowD4", "arrowD5", "estimate", "uni0472", "uni0473"]
 VERT = dict(ascender=718, descender=-282, capHeight=718, xHeight=524,
             openTypeHheaAscender=718, openTypeHheaDescender=-282, openTypeHheaLineGap=0,
             openTypeOS2TypoAscender=718, openTypeOS2TypoDescender=-282, openTypeOS2TypoLineGap=0,
-            openTypeOS2WinAscent=977, openTypeOS2WinDescent=282)
+            openTypeOS2WinAscent=1210, openTypeOS2WinDescent=500)   # clip box for stacked-mark capitals and dot-below descenders (see build_latin_coverage.py)
 
 def main(src):
     doc = DesignSpaceDocument()

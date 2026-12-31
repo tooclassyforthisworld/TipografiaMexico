@@ -2,6 +2,10 @@
 <glyph name="Ntilde" format="2">
   <advance width="526"/>
   <unicode hex="00D1"/>
+  <anchor x="263" y="910" name="top"/>
+  <anchor x="263" y="-60" name="bottom"/>
+  <anchor x="429" y="0" name="ogonek"/>
+  <anchor x="449" y="623" name="horn"/>
   <outline>
     <contour>
       <point x="400" y="863" type="line"/>

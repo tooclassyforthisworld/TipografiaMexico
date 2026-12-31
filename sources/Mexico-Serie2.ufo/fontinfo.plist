@@ -110,9 +110,9 @@
     <key>openTypeOS2WidthClass</key>
     <integer>5</integer>
     <key>openTypeOS2WinAscent</key>
-    <integer>977</integer>
+    <integer>1210</integer>
     <key>openTypeOS2WinDescent</key>
-    <integer>282</integer>
+    <integer>500</integer>
     <key>postscriptBlueFuzz</key>
     <integer>0</integer>
     <key>postscriptBlueScale</key>

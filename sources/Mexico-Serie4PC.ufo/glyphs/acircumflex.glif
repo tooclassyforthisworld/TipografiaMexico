@@ -2,6 +2,10 @@
 <glyph name="acircumflex" format="2">
   <advance width="481"/>
   <unicode hex="00E2"/>
+  <anchor x="241" y="791" name="top"/>
+  <anchor x="241" y="-79" name="bottom"/>
+  <anchor x="393" y="-19" name="ogonek"/>
+  <anchor x="409" y="451" name="horn"/>
   <outline>
     <contour>
       <point x="201" y="751" type="line"/>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="567"/>
+  <unicode hex="0127"/>
+  <anchor x="281" y="853" name="top"/>
+  <anchor x="281" y="-60" name="bottom"/>
+  <anchor x="465" y="0" name="ogonek"/>
+  <anchor x="491" y="700" name="horn"/>
+  <outline>
+    <contour>
+      <point x="419.5" y="0.0" type="line"/>
+      <point x="522.5" y="0.0" type="line"/>
+      <point x="522.5" y="368.0" type="line" smooth="yes"/>
+      <point x="522.5" y="485.0"/>
+      <point x="441.5" y="546.0"/>
+      <point x="337.5" y="546.0" type="curve" smooth="yes"/>
+      <point x="264.5" y="546.0"/>
+      <point x="190.5" y="493.0"/>
+      <point x="190.5" y="493.0" type="curve"/>
+      <point x="190.5" y="795.0" type="line"/>
+      <point x="87.5" y="794.0" type="line"/>
+      <point x="88.5" y="0.0" type="line"/>
+      <point x="192.5" y="0.0" type="line"/>
+      <point x="191.5" y="421.0" type="line"/>
+      <point x="191.5" y="421.0"/>
+      <point x="281.5" y="458.0"/>
+      <point x="328.5" y="458.0" type="curve" smooth="yes"/>
+      <point x="417.5" y="458.0"/>
+      <point x="419.5" y="392.0"/>
+      <point x="419.5" y="353.0" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="40.0" y="600.5" type="line"/>
+      <point x="296.5" y="600.5" type="line"/>
+      <point x="296.5" y="675.5" type="line"/>
+      <point x="40.0" y="675.5" type="line"/>
+    </contour>
+  </outline>
+</glyph>

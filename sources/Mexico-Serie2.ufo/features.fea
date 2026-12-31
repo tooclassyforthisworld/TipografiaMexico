@@ -1,18 +1,43 @@
 languagesystem DFLT dflt;
 languagesystem latn dflt;
 
-@MarkAbove = [gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 dotaccentcomb dieresiscomb uni030A hungarumlautcomb uni030C];
-@MarkBelow = [dotbelowcomb uni0324 uni0325 uni032C uni032D uni032E uni0330 uni0331 uni0327];
+@MarkAbove = [gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 dotaccentcomb dieresiscomb uni030A hungarumlautcomb uni030C hookabovecomb uni030F uni0311 uni0312 uni0313 uni0315 uni030D uni1DC4 uni1DC5 uni1DC6 uni1DC7 uni0302_0300 uni0302_0301 uni0302_0309 uni0302_0303 uni0306_0300 uni0306_0301 uni0306_0309 uni0306_0303];
+@MarkBelow = [dotbelowcomb uni0324 uni0325 uni032C uni032D uni032E uni0330 uni0331 uni0327 uni0328 uni0326 uni0332 uni035F uni0329 uni032F];
 
-feature ccmp {
-    # an i carrying a mark above loses its dot (otherwise the mark would sit on top of the dot)
+lookup ccmp_stack {
+    # Vietnamese: circumflex / breve with grave, acute, hook above, tilde get their own staggered arrangement
+    sub uni0302 gravecomb by uni0302_0300;
+    sub uni0302 acutecomb by uni0302_0301;
+    sub uni0302 hookabovecomb by uni0302_0309;
+    sub uni0302 tildecomb by uni0302_0303;
+    sub uni0306 gravecomb by uni0306_0300;
+    sub uni0306 acutecomb by uni0306_0301;
+    sub uni0306 hookabovecomb by uni0306_0309;
+    sub uni0306 tildecomb by uni0306_0303;
+} ccmp_stack;
+
+lookup ccmp_dotless {
+    # an i / j carrying a mark above loses its dot (otherwise the mark would sit on top of the dot)
     sub i' @MarkAbove by dotlessi;
     sub i' @MarkBelow @MarkAbove by dotlessi;
+    sub j' @MarkAbove by uni0237;
+    sub j' @MarkBelow @MarkAbove by uni0237;
     sub istroke' @MarkAbove by istroke.dotless;
     sub istroke' @MarkBelow @MarkAbove by istroke.dotless;
+} ccmp_dotless;
+
+feature ccmp {
+    lookup ccmp_stack;
+    lookup ccmp_dotless;
 } ccmp;
 
 feature liga {
     sub f l by fl;
     sub f i by fi;
 } liga;
+
+feature numr { sub [zero one two three four five six seven eight nine] by [uni2070 uni00B9 uni00B2 uni00B3 uni2074 uni2075 uni2076 uni2077 uni2078 uni2079]; } numr;
+feature dnom { sub [zero one two three four five six seven eight nine] by [zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom]; } dnom;
+feature sups { sub [zero one two three four five six seven eight nine] by [uni2070 uni00B9 uni00B2 uni00B3 uni2074 uni2075 uni2076 uni2077 uni2078 uni2079]; } sups;
+feature subs { sub [zero one two three four five six seven eight nine] by [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089]; } subs;
+feature sinf { sub [zero one two three four five six seven eight nine] by [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089]; } sinf;

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslashacute" format="2">
+  <advance width="644"/>
+  <unicode hex="01FE"/>
+  <anchor x="322" y="-67" name="bottom"/>
+  <anchor x="545" y="-7" name="ogonek"/>
+  <anchor x="583" y="630" name="horn"/>
+  <anchor x="322" y="999" name="top"/>
+  <outline>
+    <component base="Oslash"/>
+    <component base="acutecomb" xOffset="322.0" yOffset="791.0"/>
+  </outline>
+</glyph>

@@ -2,9 +2,10 @@
 <glyph name="dotlessi" format="2">
   <advance width="278"/>
   <unicode hex="0131"/>
-  <anchor x="139.0" y="594" name="top"/>
-  <anchor x="139.0" y="-60" name="bottom"/>
-  <anchor x="192.2" y="0" name="ogonek"/>
+  <anchor x="139" y="594" name="top"/>
+  <anchor x="139" y="-60" name="bottom"/>
+  <anchor x="192" y="0" name="ogonek"/>
+  <anchor x="167" y="406" name="horn"/>
   <outline>
     <contour>
       <point x="69" y="532" type="line"/>

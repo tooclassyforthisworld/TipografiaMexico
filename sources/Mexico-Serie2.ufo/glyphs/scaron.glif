@@ -2,6 +2,10 @@
 <glyph name="scaron" format="2">
   <advance width="490"/>
   <unicode hex="0161"/>
+  <anchor x="242" y="804" name="top"/>
+  <anchor x="242" y="-74" name="bottom"/>
+  <anchor x="402" y="-14" name="ogonek"/>
+  <anchor x="409" y="415" name="horn"/>
   <outline>
     <contour>
       <point x="315" y="618" type="line"/>

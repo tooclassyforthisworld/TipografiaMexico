@@ -2,9 +2,10 @@
 <glyph name="istroke" format="2">
   <advance width="288"/>
   <unicode hex="0268"/>
-  <anchor x="144.0" y="800.9706256925532" name="top"/>
-  <anchor x="144.0" y="-60" name="bottom"/>
-  <anchor x="183.52" y="0" name="ogonek"/>
+  <anchor x="144" y="801" name="top"/>
+  <anchor x="144" y="-60" name="bottom"/>
+  <anchor x="184" y="0" name="ogonek"/>
+  <anchor x="216" y="648" name="horn"/>
   <outline>
     <contour>
       <point x="205" y="682" type="curve" smooth="yes"/>

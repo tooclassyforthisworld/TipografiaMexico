@@ -2,10 +2,10 @@
 <glyph name="Omacron" format="2">
   <advance width="564"/>
   <unicode hex="014C"/>
-  <anchor x="282.0131914981815" y="-67" name="bottom"/>
-  <anchor x="465.1832170367995" y="-7" name="ogonek"/>
+  <anchor x="282" y="-67" name="bottom"/>
+  <anchor x="465" y="-7" name="ogonek"/>
   <outline>
     <component base="O"/>
-    <component base="uni0304" xOffset="282.0131914981815" yOffset="792"/>
+    <component base="uni0304" xOffset="282.0131914981815" yOffset="792.0"/>
   </outline>
 </glyph>

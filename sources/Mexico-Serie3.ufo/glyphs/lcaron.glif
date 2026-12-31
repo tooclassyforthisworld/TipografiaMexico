@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="406"/>
+  <unicode hex="013E"/>
+  <anchor x="140" y="-80" name="bottom"/>
+  <anchor x="205" y="-20" name="ogonek"/>
+  <anchor x="184" y="671" name="horn"/>
+  <outline>
+    <component base="l"/>
+    <component base="quoteright" xOffset="161.5" yOffset="71.0"/>
+  </outline>
+</glyph>

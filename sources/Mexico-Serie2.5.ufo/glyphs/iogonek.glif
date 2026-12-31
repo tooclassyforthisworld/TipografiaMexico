@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek" format="2">
+  <advance width="284"/>
+  <unicode hex="012F"/>
+  <anchor x="144" y="804" name="top"/>
+  <anchor x="144" y="-62" name="bottom"/>
+  <anchor x="180" y="614" name="horn"/>
+  <outline>
+    <component base="i"/>
+    <component base="uni0328" xOffset="204.0" yOffset="-2.0"/>
+  </outline>
+</glyph>

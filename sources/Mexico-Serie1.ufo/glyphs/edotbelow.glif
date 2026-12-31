@@ -2,8 +2,8 @@
 <glyph name="edotbelow" format="2">
   <advance width="560"/>
   <unicode hex="1EB9"/>
-  <anchor x="274.5" y="603.9796487630136" name="top"/>
-  <anchor x="466.4" y="-14.010113033990933" name="ogonek"/>
+  <anchor x="274" y="604" name="top"/>
+  <anchor x="466" y="-14" name="ogonek"/>
   <outline>
     <component base="e"/>
     <component base="dotbelowcomb" xOffset="274.5" yOffset="-74.01011303399093"/>

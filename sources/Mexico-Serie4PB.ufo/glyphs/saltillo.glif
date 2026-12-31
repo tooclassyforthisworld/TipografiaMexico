@@ -2,6 +2,10 @@
 <glyph name="saltillo" format="2">
   <advance width="211"/>
   <unicode hex="A78C"/>
+  <anchor x="106" y="590" name="top"/>
+  <anchor x="106" y="237" name="bottom"/>
+  <anchor x="142" y="0" name="ogonek"/>
+  <anchor x="122" y="437" name="horn"/>
   <outline>
     <contour>
       <point x="154" y="532" type="line"/>

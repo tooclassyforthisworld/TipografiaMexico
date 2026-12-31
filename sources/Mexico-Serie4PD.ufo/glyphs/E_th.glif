@@ -2,9 +2,10 @@
 <glyph name="Eth" format="2">
   <advance width="580"/>
   <unicode hex="00D0"/>
-  <anchor x="270.0" y="784" name="top"/>
-  <anchor x="270.0" y="-62.05765241096369" name="bottom"/>
-  <anchor x="475.2" y="-2.057652410963693" name="ogonek"/>
+  <anchor x="270" y="784" name="top"/>
+  <anchor x="270" y="-62" name="bottom"/>
+  <anchor x="475" y="-2" name="ogonek"/>
+  <anchor x="508" y="623" name="horn"/>
   <outline>
     <contour>
       <point x="74" y="718" type="line"/>

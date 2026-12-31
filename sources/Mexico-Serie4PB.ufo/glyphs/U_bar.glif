@@ -2,9 +2,10 @@
 <glyph name="Ubar" format="2">
   <advance width="585"/>
   <unicode hex="0244"/>
-  <anchor x="292.56" y="785" name="top"/>
-  <anchor x="292.56" y="-68" name="bottom"/>
-  <anchor x="463.94" y="-8" name="ogonek"/>
+  <anchor x="293" y="785" name="top"/>
+  <anchor x="293" y="-68" name="bottom"/>
+  <anchor x="464" y="-8" name="ogonek"/>
+  <anchor x="513" y="624" name="horn"/>
   <outline>
     <contour>
       <point x="517.06" y="718" type="line"/>

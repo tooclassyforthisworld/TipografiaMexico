@@ -13,17 +13,57 @@
       <string>Atilde</string>
       <string>Amacron</string>
       <string>Adotbelow</string>
+      <string>uni023A</string>
+      <string>Abreve</string>
+      <string>Aogonek</string>
+      <string>uni01CD</string>
+      <string>uni01DE</string>
+      <string>uni01E0</string>
+      <string>Aringacute</string>
+      <string>uni0200</string>
+      <string>uni0202</string>
+      <string>uni0226</string>
+      <string>uni1E00</string>
+      <string>uni1EA2</string>
+      <string>uni1EA4</string>
+      <string>uni1EA6</string>
+      <string>uni1EA8</string>
+      <string>uni1EAA</string>
+      <string>uni1EAC</string>
+      <string>uni1EAE</string>
+      <string>uni1EB0</string>
+      <string>uni1EB2</string>
+      <string>uni1EB4</string>
+      <string>uni1EB6</string>
     </array>
     <key>public.kern1.L</key>
     <array>
       <string>L</string>
       <string>Lslash</string>
+      <string>uni023D</string>
+      <string>uni2C62</string>
+      <string>Ldot</string>
+      <string>uni20BA</string>
+      <string>Lacute</string>
+      <string>uni013B</string>
+      <string>uni1E38</string>
+      <string>uni1E3A</string>
+      <string>uni1E3C</string>
     </array>
     <key>public.kern1.Y</key>
     <array>
       <string>Y</string>
       <string>Yacute</string>
       <string>Ydieresis</string>
+      <string>uni01B3</string>
+      <string>uni0194</string>
+      <string>Ycircumflex</string>
+      <string>uni0232</string>
+      <string>uni1E8E</string>
+      <string>Ygrave</string>
+      <string>uni1EF4</string>
+      <string>uni1EF6</string>
+      <string>uni1EF8</string>
     </array>
     <key>public.kern2.A</key>
     <array>
@@ -37,12 +77,47 @@
       <string>Atilde</string>
       <string>Amacron</string>
       <string>Adotbelow</string>
+      <string>uni2C6F</string>
+      <string>uni023A</string>
+      <string>Abreve</string>
+      <string>Aogonek</string>
+      <string>uni01CD</string>
+      <string>uni01DE</string>
+      <string>uni01E0</string>
+      <string>uni01E2</string>
+      <string>Aringacute</string>
+      <string>AEacute</string>
+      <string>uni0200</string>
+      <string>uni0202</string>
+      <string>uni0226</string>
+      <string>uni1E00</string>
+      <string>uni1EA2</string>
+      <string>uni1EA4</string>
+      <string>uni1EA6</string>
+      <string>uni1EA8</string>
+      <string>uni1EAA</string>
+      <string>uni1EAC</string>
+      <string>uni1EAE</string>
+      <string>uni1EB0</string>
+      <string>uni1EB2</string>
+      <string>uni1EB4</string>
+      <string>uni1EB6</string>
     </array>
     <key>public.kern2.Y</key>
     <array>
       <string>Y</string>
       <string>Yacute</string>
       <string>Ydieresis</string>
+      <string>uni2144</string>
+      <string>uni01B3</string>
+      <string>uni0194</string>
+      <string>Ycircumflex</string>
+      <string>uni0232</string>
+      <string>uni1E8E</string>
+      <string>Ygrave</string>
+      <string>uni1EF4</string>
+      <string>uni1EF6</string>
+      <string>uni1EF8</string>
     </array>
     <key>public.kern2._empty_lu.1_st.1_cl.0</key>
     <array/>
@@ -61,6 +136,27 @@
       <string>adieresismacron</string>
       <string>aeacute</string>
       <string>adotbelow</string>
+      <string>uni2C65</string>
+      <string>abreve</string>
+      <string>aogonek</string>
+      <string>uni01E1</string>
+      <string>uni01E3</string>
+      <string>aringacute</string>
+      <string>uni0201</string>
+      <string>uni0203</string>
+      <string>uni0227</string>
+      <string>uni1E01</string>
+      <string>uni1EA3</string>
+      <string>uni1EA5</string>
+      <string>uni1EA7</string>
+      <string>uni1EA9</string>
+      <string>uni1EAB</string>
+      <string>uni1EAD</string>
+      <string>uni1EAF</string>
+      <string>uni1EB1</string>
+      <string>uni1EB3</string>
+      <string>uni1EB5</string>
+      <string>uni1EB7</string>
     </array>
     <key>public.kern2.dotlessi</key>
     <array>
@@ -76,6 +172,14 @@
       <string>idotbelow</string>
       <string>istroke</string>
       <string>istroke.dotless</string>
+      <string>uni026A</string>
+      <string>ibreve</string>
+      <string>iogonek</string>
+      <string>uni0209</string>
+      <string>uni020B</string>
+      <string>uni1E2D</string>
+      <string>uni1E2F</string>
+      <string>uni1EC9</string>
     </array>
     <key>public.kern2.e</key>
     <array>
@@ -88,6 +192,23 @@
       <string>ecaron</string>
       <string>edotbelow</string>
       <string>etilde</string>
+      <string>ebreve</string>
+      <string>edotaccent</string>
+      <string>eogonek</string>
+      <string>uni0205</string>
+      <string>uni0207</string>
+      <string>uni0229</string>
+      <string>uni1E15</string>
+      <string>uni1E17</string>
+      <string>uni1E19</string>
+      <string>uni1E1B</string>
+      <string>uni1E1D</string>
+      <string>uni1EBB</string>
+      <string>uni1EBF</string>
+      <string>uni1EC1</string>
+      <string>uni1EC3</string>
+      <string>uni1EC5</string>
+      <string>uni1EC7</string>
     </array>
     <key>public.kern2.o</key>
     <array>
@@ -105,6 +226,32 @@
       <string>oogonekmacron</string>
       <string>odieresismacron</string>
       <string>odotbelow</string>
+      <string>uni0275</string>
+      <string>uni0298</string>
+      <string>ohorn</string>
+      <string>obreve</string>
+      <string>ohungarumlaut</string>
+      <string>oslashacute</string>
+      <string>uni020D</string>
+      <string>uni020F</string>
+      <string>uni022D</string>
+      <string>uni022F</string>
+      <string>uni0231</string>
+      <string>uni1E4D</string>
+      <string>uni1E4F</string>
+      <string>uni1E51</string>
+      <string>uni1E53</string>
+      <string>uni1ECF</string>
+      <string>uni1ED1</string>
+      <string>uni1ED3</string>
+      <string>uni1ED5</string>
+      <string>uni1ED7</string>
+      <string>uni1ED9</string>
+      <string>uni1EDB</string>
+      <string>uni1EDD</string>
+      <string>uni1EDF</string>
+      <string>uni1EE1</string>
+      <string>uni1EE3</string>
     </array>
     <key>public.kern2.u</key>
     <array>
@@ -121,12 +268,41 @@
       <string>udieresisgrave</string>
       <string>udotbelow</string>
       <string>ubar</string>
+      <string>uni028A</string>
+      <string>uhorn</string>
+      <string>ubreve</string>
+      <string>uring</string>
+      <string>uhungarumlaut</string>
+      <string>uogonek</string>
+      <string>uni01D8</string>
+      <string>uni0215</string>
+      <string>uni0217</string>
+      <string>uni1E73</string>
+      <string>uni1E75</string>
+      <string>uni1E77</string>
+      <string>uni1E79</string>
+      <string>uni1E7B</string>
+      <string>uni1EE7</string>
+      <string>uni1EE9</string>
+      <string>uni1EEB</string>
+      <string>uni1EED</string>
+      <string>uni1EEF</string>
+      <string>uni1EF1</string>
     </array>
     <key>public.kern2.y</key>
     <array>
       <string>y</string>
       <string>yacute</string>
       <string>ydieresis</string>
+      <string>uni01B4</string>
+      <string>ycircumflex</string>
+      <string>uni0233</string>
+      <string>uni1E8F</string>
+      <string>uni1E99</string>
+      <string>ygrave</string>
+      <string>uni1EF5</string>
+      <string>uni1EF7</string>
+      <string>uni1EF9</string>
     </array>
   </dict>
 </plist>

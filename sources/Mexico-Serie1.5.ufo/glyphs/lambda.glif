@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lambda" format="2">
+  <advance width="534"/>
+  <unicode hex="03BB"/>
+  <anchor x="266" y="856" name="top"/>
+  <anchor x="266" y="-60" name="bottom"/>
+  <anchor x="457" y="0" name="ogonek"/>
+  <anchor x="472" y="663" name="horn"/>
+  <outline>
+    <contour>
+      <point x="388.5" y="0.0" type="line"/>
+      <point x="517.0" y="0.0" type="line"/>
+      <point x="144.5" y="797.0" type="line"/>
+      <point x="16.0" y="797.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="16.0" y="0.0" type="line"/>
+      <point x="144.5" y="0.0" type="line"/>
+      <point x="368.0" y="318.8" type="line"/>
+      <point x="239.5" y="357.4" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -2,6 +2,10 @@
 <glyph name="Ccedilla" format="2">
   <advance width="512"/>
   <unicode hex="00C7"/>
+  <anchor x="258" y="792" name="top"/>
+  <anchor x="258" y="-268" name="bottom"/>
+  <anchor x="423" y="-10" name="ogonek"/>
+  <anchor x="443" y="631" name="horn"/>
   <outline>
     <contour>
       <point x="467" y="108" type="line"/>

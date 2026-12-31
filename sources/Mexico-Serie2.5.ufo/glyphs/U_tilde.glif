@@ -2,10 +2,10 @@
 <glyph name="Utilde" format="2">
   <advance width="610"/>
   <unicode hex="0168"/>
-  <anchor x="305.5" y="-69" name="bottom"/>
-  <anchor x="490.56" y="-9" name="ogonek"/>
+  <anchor x="306" y="-69" name="bottom"/>
+  <anchor x="491" y="-9" name="ogonek"/>
   <outline>
     <component base="U"/>
-    <component base="tildecomb" xOffset="305.5" yOffset="784"/>
+    <component base="tildecomb" xOffset="305.5" yOffset="784.0"/>
   </outline>
 </glyph>

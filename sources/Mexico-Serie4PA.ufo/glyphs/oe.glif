@@ -2,9 +2,10 @@
 <glyph name="oe" format="2">
   <advance width="886"/>
   <unicode hex="0153"/>
-  <anchor x="445.5" y="603.9706256925532" name="top"/>
-  <anchor x="445.5" y="-74" name="bottom"/>
-  <anchor x="753.6800000000001" y="-14" name="ogonek"/>
+  <anchor x="446" y="604" name="top"/>
+  <anchor x="446" y="-74" name="bottom"/>
+  <anchor x="754" y="-14" name="ogonek"/>
+  <anchor x="819" y="451" name="horn"/>
   <outline>
     <contour>
       <point x="772" y="96" type="line"/>

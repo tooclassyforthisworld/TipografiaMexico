@@ -2,6 +2,10 @@
 <glyph name="adieresis" format="2">
   <advance width="483"/>
   <unicode hex="00E4"/>
+  <anchor x="241" y="778" name="top"/>
+  <anchor x="241" y="-79" name="bottom"/>
+  <anchor x="393" y="-19" name="ogonek"/>
+  <anchor x="409" y="451" name="horn"/>
   <outline>
     <contour>
       <point x="184" y="679" type="curve" smooth="yes"/>

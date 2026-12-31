@@ -2,6 +2,10 @@
 <glyph name="pi" format="2">
   <advance width="582"/>
   <unicode hex="03C0"/>
+  <anchor x="252" y="590" name="top"/>
+  <anchor x="252" y="-60" name="bottom"/>
+  <anchor x="447" y="0" name="ogonek"/>
+  <anchor x="467" y="402" name="horn"/>
   <outline>
     <contour>
       <point x="314" y="421" type="line"/>

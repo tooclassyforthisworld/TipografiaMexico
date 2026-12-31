@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hcircumflex" format="2">
+  <advance width="543"/>
+  <unicode hex="0125"/>
+  <anchor x="274" y="-60" name="bottom"/>
+  <anchor x="441" y="0" name="ogonek"/>
+  <anchor x="451" y="666" name="horn"/>
+  <anchor x="274" y="1042" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="uni0302" xOffset="274.0" yOffset="856.0"/>
+  </outline>
+</glyph>

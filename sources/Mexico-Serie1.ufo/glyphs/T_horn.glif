@@ -2,9 +2,10 @@
 <glyph name="Thorn" format="2">
   <advance width="690"/>
   <unicode hex="00DE"/>
-  <anchor x="366.5" y="784" name="top"/>
-  <anchor x="366.5" y="-60" name="bottom"/>
-  <anchor x="575.88" y="0" name="ogonek"/>
+  <anchor x="366" y="784" name="top"/>
+  <anchor x="366" y="-60" name="bottom"/>
+  <anchor x="576" y="0" name="ogonek"/>
+  <anchor x="597" y="583" name="horn"/>
   <outline>
     <contour>
       <point x="241" y="620" type="line"/>

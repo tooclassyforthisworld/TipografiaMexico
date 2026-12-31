@@ -2,10 +2,10 @@
 <glyph name="Xdieresis" format="2">
   <advance width="504"/>
   <unicode hex="1E8C"/>
-  <anchor x="250.5" y="-60" name="bottom"/>
-  <anchor x="429.48" y="0" name="ogonek"/>
+  <anchor x="250" y="-60" name="bottom"/>
+  <anchor x="429" y="0" name="ogonek"/>
   <outline>
     <component base="X"/>
-    <component base="dieresiscomb" xOffset="250.5" yOffset="784"/>
+    <component base="dieresiscomb" xOffset="250.5" yOffset="784.0"/>
   </outline>
 </glyph>

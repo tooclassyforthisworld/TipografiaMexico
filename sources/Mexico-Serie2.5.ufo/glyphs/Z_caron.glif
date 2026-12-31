@@ -2,6 +2,10 @@
 <glyph name="Zcaron" format="2">
   <advance width="541"/>
   <unicode hex="017D"/>
+  <anchor x="246" y="952" name="top"/>
+  <anchor x="246" y="-60" name="bottom"/>
+  <anchor x="402" y="0" name="ogonek"/>
+  <anchor x="409" y="589" name="horn"/>
   <outline>
     <contour>
       <point x="339" y="766" type="line"/>

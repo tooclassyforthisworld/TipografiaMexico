@@ -42,13 +42,14 @@ original brief. `wdth` = mean advance of A–Z a–z 0–9 relative to each grou
   Per-master percentages: `documentation/ast-compensation.md`; build `scripts/build_asturian.py`; checks `scripts/test_asturian.py`.
 * Digit spacing evened out in all masters (the sources had irregular sidebearings and, in Bold, colliding pairs such as `01`, `12`, `71`, `1.5`): flat sides = 0.43 × stem, curved/open sides by measured openness, pair kerning recomputed. Details: `documentation/digit-spacing.md`; `scripts/fix_digit_spacing.py`, `scripts/test_digits.py`.
 * Saltillos Ꞌ ꞌ are drawn as the stem of the `!` without its dot (same taper and node order, shortened; width tied to each master's stem), not as the quoteright; ʼ U+02BC stays an apostrophe. `ɨ` carries the `i` dot; `istroke.dotless` replaces it before a mark above (`ccmp`). `scripts/fix_dots_saltillo_istroke.py`.
-* Metrics unified (ascender 718, descender −282, cap 718, x 524, typo = hhea, lineGap 0, win 977/282, USE_TYPO_METRICS).
+* **Extended Latin coverage: 322 → 960 code points** — all Google Fonts Latin sets at 95.5–100 % (Core, Vietnamese, PriAfrican 100 %; African 98.6 %), 102 of 185 tm-Latin-MX characters. Precomposed letters, combining marks with stacking, African/IPA letters, Ʒ ẞ ð þ ŋ ə ƀ, fractions, superiors/inferiors, arrows (from the family's own `arrow1`–`5`), shapes, currency. All new glyphs are in the UFOs. Method, list of glyphs and what is not supported: `documentation/latin-coverage.md`; build `scripts/build_latin_coverage.py`; checks `scripts/test_latin_coverage.py`.
+* Metrics unified (ascender 718, descender −282, cap 718, x 524, typo = hhea, lineGap 0, win 1210/500 so stacked marks do not clip, USE_TYPO_METRICS).
 
 ## Open points
-1. **tm-Latin-MX is only partly covered**: 41 of 185 spec characters with a Unicode value (`documentation/tm-Latin-MX-coverage.md`). The
-   144 missing are mostly IPA/phonetic letters (hooked, turned, small-cap, Ŋ…) that need new drawings. `locl` is not implemented
-   (no language-specific alternates exist).
-2. Not exported (incompatible or one-weight-only): `arrowD2–D5`, `estimate`, and Bold-only `ß þ π Ѳ ѳ` (listed in `public.skipExportGlyphs`).
+1. **tm-Latin-MX is partly covered**: 102 of 185 spec characters with a Unicode value (`documentation/tm-Latin-MX-coverage.md`). The
+   rest are mostly small capitals, Greek-derived letters, affricate ligatures and tack/ring diacritics. `locl` is not implemented
+   (no language-specific alternates exist). Not supported from the Google Fonts sets: ₪ ₹ ₼ ₾ ℮ ɤ Ɤ Ʝ Ꞵ ꞵ Ꞷ ꞷ ᶿ ᶶ (`documentation/latin-coverage.md`).
+2. Not exported (incompatible or one-weight-only): `arrowD2–D5`, `estimate`, and Bold-only `Ѳ ѳ` (listed in `public.skipExportGlyphs`).
 3. Upstream `MEXICOSerie3_Espaciado_dígitos_1_y_á_corregidos.ttf` makes the digits tabular (advance 520); it exists for Serie3 only, so it
    was **not** merged (it would break the width axis). Only its `á` fix was reproduced for all Bold masters.
 4. The ogonek on ǫ sits slightly detached; accents show ≤ 22 u non-linearity
