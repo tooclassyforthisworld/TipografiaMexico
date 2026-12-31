@@ -35,6 +35,9 @@ Las fuentes originales tenían detalles que sólo se notan al usarlas en serio. 
 * **Acentos y puntos centrados.** Los puntos de `i`, `j` y de los acentos eran cuadrados en negrita; ahora son los mismos cuadrados redondeados en todos los pesos. La diéresis de las letras ya dibujadas (ä, ë, ï, ö, ü) se centra sobre la letra, y el acento de Ĵ ĵ ǰ se centra sobre el trazo.
 * **`á` en negrita:** la `a` base se había encogido y desplazado en las series intermedias; se reparó.
 * **Glifos rotos en series intermedias:** `minus`, guiones, `macron` y `fraction` estaban sesgados o desalineados, y `Ô`, `ª` y `№` estaban vacíos. Todo corregido.
+* **Regular más condensado:** en «MÉXICO» la X era demasiado estrecha frente a las demás letras y la pareja C–O quedaba floja. La X de las series 4PD y 4PE recupera su proporción (1.05 veces la H, con el mismo grosor de trazo) y C–O lleva un kerning que crece con la condensación.
+* **Ʒ ʒ Ƹ ƹ ẞ:** el trazo horizontal superior abarca todo el ancho del bowl, y la ẞ en negrita se dimensiona a partir de su bowl para no ensancharse.
+* **Okina ʻ (U+02BB):** es la ʼ girada 180°, a la misma altura que ella y que las letras modificadoras.
 * **Saltillos Ꞌ ꞌ** dibujados con el cuerpo del signo `!` sin su punto, no como una comilla; **ɨ** con su punto.
 * **Métricas unificadas:** una sola altura de ascendente, descendente y mayúscula en todos los masters, y espacio vertical suficiente para que los acentos apilados no se recorten.
 * **Compatibilidad entre masters verificada:** la interpolación no reporta ningún problema estructural y las instancias intermedias no se salen del rango de las esquinas.

@@ -419,7 +419,7 @@ def ezh_capital(c):
     """Ʒ : bowl of `three` + flat top bar + diagonal landing on the bowl's waist edge (see ezh_frame)."""
     F = ezh_frame(c)
     P0, P1 = F["P0"], F["P1"]; ytop, yu = F["ytop"], F["yu"]
-    xb0 = F["xl"](yu) - 0.95 * F["Td"]
+    xb0 = F["bl"] + 0.02 * (F["br"] - F["bl"])                           # the top bar spans the width of the bowl
     poly_ = poly(ezh_top_pts(F, xb0), c.sign)
     return [F["L"], poly_], F["br"]
 
@@ -492,7 +492,10 @@ def batch_misc(c):
     c.put(0x1C2, c.ol("daggerdbl"), c.w("daggerdbl"), src="daggerdbl")          # ǂ
     c.put(0x1C3, c.ol("exclam"), c.w("exclam"), src="exclam")                   # ǃ
     # --- modifier letters that copy existing punctuation drawings
-    c.put(0x2BB, c.ol("quoteleft"), c.w("quoteleft"), src="quoteleft")          # ʻ
+    # ʻ okina (turned comma): the modifier apostrophe ʼ turned 180° about its own centre, so it has the same size and height
+    # as ʼ and sits with it at the top of the letters (the quoteleft hangs 43 units lower, as quotation marks do)
+    _a = c.ol("uni02BC"); _b = bbox(_a)
+    c.put(0x2BB, rot180(_a, (_b[0] + _b[2]) / 2, (_b[1] + _b[3]) / 2), c.w("uni02BC"), src="uni02BC")    # ʻ
     c.put(0x2C8, c.ol("quotesingle"), c.w("quotesingle"), src="quotesingle")    # ˈ
     qs = affine(c.ol("quotesingle"), 1, 0, 0.18, 1, 0, 0)
     qb = bbox(qs); qo = bbox(c.ol("quotesingle"))
@@ -533,7 +536,12 @@ def batch_sharp_s(c):
     M = c.M; S = M.stem
     F = ezh_frame(c, top_inset=0.04)
     L = F["L"]; ytop, yu, bar_th = F["ytop"], F["yu"], F["bar_th"]
-    x0 = F["bl"] - 0.80 * S - S                                          # stem left edge: clear of the bowl terminal
+    # stem left edge, clear of the bowl terminal.  In the Regular masters (stem ~100) the clearance is 0.8 stem; in the Bold
+    # masters (stem 150) that would make the letter far too wide next to its bowl, so there the whole letter is sized from the
+    # bowl instead (ink width = 1.52 x bowl width, the proportion the Regular masters sit at, 1.48-1.54), clearance >= 0.4 stem.
+    bowl_w = F["br"] - F["bl"]
+    clear = 0.80 * S if S < 125 else max(0.40 * S, 0.52 * bowl_w - S)
+    x0 = F["bl"] - clear - S
     rxo = ryo = 0.31 * M.cap                                             # shoulder radius
     cxd, cyd = x0 + rxo, ytop - ryo
     shoulder = arc_band(cxd, cyd, rxo, ryo, rxo - S, ryo - bar_th, 180, 90, c.sign)

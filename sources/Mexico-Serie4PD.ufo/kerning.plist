@@ -953,6 +953,24 @@
       <integer>-40</integer>
       <key>Atilde</key>
       <integer>-40</integer>
+      <key>C</key>
+      <integer>-10</integer>
+      <key>G</key>
+      <integer>-10</integer>
+      <key>O</key>
+      <integer>-10</integer>
+      <key>Oacute</key>
+      <integer>-10</integer>
+      <key>Ocircumflex</key>
+      <integer>-10</integer>
+      <key>Odieresis</key>
+      <integer>-10</integer>
+      <key>Ograve</key>
+      <integer>-10</integer>
+      <key>Otilde</key>
+      <integer>-10</integer>
+      <key>Q</key>
+      <integer>-10</integer>
       <key>Y</key>
       <integer>-40</integer>
       <key>Yacute</key>

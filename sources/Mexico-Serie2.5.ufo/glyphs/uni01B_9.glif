@@ -34,8 +34,8 @@
     <contour>
       <point x="329.1" y="202.1" type="line"/>
       <point x="232.7" y="398.0" type="line"/>
-      <point x="377.9" y="398.0" type="line"/>
-      <point x="377.9" y="526.5" type="line"/>
+      <point x="428.3" y="398.0" type="line"/>
+      <point x="428.3" y="526.5" type="line"/>
       <point x="77.6" y="526.5" type="line"/>
       <point x="77.6" y="396.1" type="line"/>
       <point x="183.1" y="181.7" type="line"/>
