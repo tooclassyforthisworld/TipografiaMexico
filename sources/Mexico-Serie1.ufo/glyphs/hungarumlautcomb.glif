@@ -2,19 +2,23 @@
 <glyph name="hungarumlautcomb" format="2">
   <unicode hex="030B"/>
   <anchor x="0" y="0" name="_top"/>
-  <anchor x="0" y="186" name="top"/>
+  <anchor x="0" y="208" name="top"/>
   <outline>
     <contour>
-      <point x="9.5" y="146" type="line"/>
-      <point x="-144.5" y="146" type="line"/>
-      <point x="-238.5" y="0" type="line"/>
-      <point x="-137.5" y="0" type="line"/>
+      <point x="-138.1" y="168.0" type="line"/>
+      <point x="-223.1" y="27.0" type="line"/>
+      <point x="-158.1" y="0.0" type="line"/>
+      <point x="-87.1" y="33.0"/>
+      <point x="-23.1" y="105.0"/>
+      <point x="-11.1" y="146.0" type="curve"/>
     </contour>
     <contour>
-      <point x="238.5" y="146" type="line"/>
-      <point x="84.5" y="146" type="line"/>
-      <point x="-9.5" y="0" type="line"/>
-      <point x="91.5" y="0" type="line"/>
+      <point x="96.1" y="168.0" type="line"/>
+      <point x="11.1" y="27.0" type="line"/>
+      <point x="76.1" y="0.0" type="line"/>
+      <point x="147.1" y="33.0"/>
+      <point x="211.1" y="105.0"/>
+      <point x="223.1" y="146.0" type="curve"/>
     </contour>
   </outline>
 </glyph>

@@ -2,10 +2,10 @@
 <glyph name="uni023B" format="2">
   <advance width="678"/>
   <unicode hex="023B"/>
-  <anchor x="346" y="870" name="top"/>
-  <anchor x="346" y="-146" name="bottom"/>
-  <anchor x="568" y="-86" name="ogonek"/>
-  <anchor x="593" y="669" name="horn"/>
+  <anchor x="346" y="864" name="top"/>
+  <anchor x="346" y="-140" name="bottom"/>
+  <anchor x="568" y="-80" name="ogonek"/>
+  <anchor x="593" y="663" name="horn"/>
   <outline>
     <contour>
       <point x="592.0" y="170.0" type="line"/>
@@ -36,10 +36,10 @@
       <point x="638.0" y="49.0" type="curve"/>
     </contour>
     <contour>
-      <point x="244.0" y="-86.0" type="line"/>
-      <point x="559.9" y="775.6" type="line"/>
-      <point x="482.1" y="804.0" type="line"/>
-      <point x="166.2" y="-57.6" type="line"/>
+      <point x="155.9" y="-80.0" type="line"/>
+      <point x="636.7" y="752.9" type="line"/>
+      <point x="558.5" y="798.0" type="line"/>
+      <point x="77.7" y="-34.9" type="line"/>
     </contour>
   </outline>
 </glyph>

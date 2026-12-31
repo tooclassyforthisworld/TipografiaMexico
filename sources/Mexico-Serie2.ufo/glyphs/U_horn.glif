@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Uhorn" format="2">
-  <advance width="724"/>
+  <advance width="719"/>
   <unicode hex="01AF"/>
   <anchor x="306" y="785" name="top"/>
   <anchor x="328" y="-68" name="bottom"/>
@@ -27,14 +27,14 @@
       <point x="588.0" y="292.0" type="curve" smooth="yes"/>
     </contour>
     <contour>
-      <point x="466.3" y="507.0" type="line"/>
-      <point x="608.1" y="507.0"/>
-      <point x="678.1" y="630.0"/>
-      <point x="683.8" y="828.6" type="curve" smooth="yes"/>
-      <point x="560.9" y="828.6" type="line"/>
-      <point x="557.1" y="718.9"/>
-      <point x="523.0" y="681.0"/>
-      <point x="466.3" y="677.3" type="curve" smooth="yes"/>
+      <point x="511.0" y="521.6" type="line"/>
+      <point x="668.5" y="521.6"/>
+      <point x="678.7" y="594.3"/>
+      <point x="678.7" y="783.5" type="curve" smooth="yes"/>
+      <point x="574.0" y="783.5" type="line"/>
+      <point x="571.0" y="703.5"/>
+      <point x="603.0" y="688.9"/>
+      <point x="511.2" y="674.4" type="curve" smooth="yes"/>
     </contour>
   </outline>
 </glyph>

@@ -208,7 +208,6 @@ def batch_bars(c):
     finish(c, 0x1E4, c.ol("G") + [rect(xcb, vr[0], xst + 1.0 * S, vr[1], c.sign)], "G")      # Ǥ
     barred(c, 0x1B5, "Z", 0.5 * cap, "widest", 1.0, 1.0)                   # Ƶ
     barred(c, 0x1B6, "z", 0.5 * xh, "widest", 1.0, 1.0)                    # ƶ
-    g_ = gname(0x1E4); c.put(0x20B2, c.ol(g_), c.w(g_), src=g_)            # ₲ guarani (G crossed by a bar)
     barred(c, 0x249, "j", 0.62 * xh, "widest", 0.8, 0.8, yref=300)         # ɉ
     barred(c, 0x248, "J", 0.62 * cap, "last", 0.8, 0.8, yref=0.62 * cap)   # Ɉ
     barred(c, 0x24D, "r", 0.42 * xh, "first", 0.8, 0.8, yref=250)          # ɍ
@@ -228,19 +227,31 @@ def batch_bars(c):
     # ɬ  l with belt
     a, b = stem_at(c, "l", 450, "widest")
     finish(c, 0x26C, c.ol("l") + [hbar(c, a, b + 1.35 * S, 0.42 * asc)], "l")
-    # slashed forms: Ȼ ȼ Ⱥ ⱥ Ⱦ ⱦ
-    tp = 0.55 * S
+    # slashed forms: Ȼ ȼ Ⱥ ⱥ Ⱦ ⱦ  -- one slash family: same angle, same perpendicular weight
+    tp = 0.60 * S; TAN = math.tan(math.radians(60.0)); DX = 1.0 / TAN       # dx per unit of dy
+
+    def slash(p0, y1):
+        return diag(c, p0, (p0[0] + (y1 - p0[1]) * DX, y1), tp)
+
     for cp, src, h in ((0x23B, "C", cap), (0x23C, "c", xh)):
-        b = c.bb(src); wd = b[2] - b[0]
-        cs = c.ol(src) + [diag(c, (b[0] + 0.26 * wd, -0.10 * h), (b[0] + 0.80 * wd, 1.10 * h), tp)]
+        b = c.bb(src); xm = (b[0] + b[2]) / 2; y0, y1 = -0.08 * h, 1.08 * h
+        cs = c.ol(src) + [slash((xm - (y1 - y0) * DX / 2 + 0.02 * (b[2] - b[0]), y0), y1)]
         finish(c, cp, cs, src)
     for cp, src, h in ((0x23A, "A", cap), (0x2C65, "a", xh)):
         b = c.bb(src); wd = b[2] - b[0]
-        cs = c.ol(src) + [diag(c, (b[0] - 0.02 * wd, 0.05 * h), (b[0] + 0.58 * wd, 0.62 * h), tp)]
-        finish(c, cp, cs, src)
+        p0 = (b[0] - 0.05 * wd, b[1] - 0.02 * h)
+        # run the bar up to the middle of the right-hand stroke, so it ends inside ink
+        y_end = 0.95 * h
+        yy = p0[1] + 0.25 * h
+        while yy < 0.97 * h:
+            x = p0[0] + (yy - p0[1]) * DX; r = runs(c.f, src, yy)
+            if r and x >= (r[-1][0] + r[-1][1]) / 2: y_end = yy; break
+            yy += 4
+        finish(c, cp, c.ol(src) + [slash(p0, y_end)], src)
     for cp, src, h in ((0x23E, "T", cap), (0x2C66, "t", xh)):
         a_, bb_ = stem_at(c, src, 0.3 * h, "widest"); xc = (a_ + bb_) / 2
-        cs = c.ol(src) + [diag(c, (xc - 1.25 * S, 0.10 * h), (xc + 1.25 * S, 0.40 * h), tp)]
+        ya, yb_ = 0.10 * h, 0.76 * h                                           # stays between baseline and crossbar
+        cs = c.ol(src) + [slash((xc - (yb_ - ya) * DX / 2, ya), yb_)]
         finish(c, cp, cs, src)
     # ɫ Ɫ  l / L with a tilde crossing the stem
     til = c.ol("tilde"); tb = bbox(til); tw = tb[2] - tb[0]
@@ -365,26 +376,52 @@ def arc_band(cx, cy, rxo, ryo, rxi, ryi, a0, a1, sign):
     return path(cmds, sign)
 
 
-def ezh_capital(c):
-    """Ʒ : the lower bowl and tongue of the family's own three (nodes 0..21 closed by a straight edge) joined to a
-    flat top bar and a diagonal taken from Z (same slope, same stroke), so the bowl keeps its drawing and weight."""
+def ezh_frame(c, top_inset=0.10):
+    """Shared construction of Ʒ and ẞ: the lower bowl (nodes 0..21 of the family's `three`, closed by a straight waist edge
+    P0 -> (x21, y21)) and a diagonal whose lower end *is* a piece of that waist edge, so bowl and diagonal meet without any
+    ledge.  The slope is solved so that the right end of the top bar stays `top_inset` of the bowl's width inside the bowl's
+    right edge: the angled top is narrower than the bowl."""
     M = c.M
     three = c.ol("three")[0]
     L = [tuple(p) for p in three[:22]]
-    zr = runs(c.f, "Z", 359); Td = float(zr[0][1] - zr[0][0])
+    zr = runs(c.f, "Z", 359); Td = float(zr[0][1] - zr[0][0])            # horizontal thickness of Z's diagonal
     z = c.ol("Z")[0]
-    kz = (z[0][0] - z[1][0]) / (z[0][1] - z[1][1])                 # dx/dy of Z's diagonal
-    bar_th = z[7][1] - z[0][1] + (z[0][1] - z[9][1]) * 0 if False else (z[8][1] - z[9][1])
-    xJ, yJ = three[21][0], three[21][1]
-    ytop = M.cap
-    yu = ytop - bar_th
-    xr_u = xJ + kz * (yu - yJ)
-    xl_u = xr_u - Td
-    ylow = 340.0
-    xr_l = xJ - kz * (yJ - ylow); xl_l = xr_l - Td
-    xb0 = three[30][0]
-    poly_ = poly([(xb0, ytop), (xr_u, ytop), (xr_u, yu), (xr_l, ylow), (xl_l, ylow), (xl_u, yu), (xb0, yu)], c.sign)
-    return [L, poly_], xr_u
+    bar_th = z[8][1] - z[9][1]
+    ytop = M.cap; yu = ytop - bar_th
+    x0t, y0t = three[0][0], three[0][1]; x21, y21 = three[21][0], three[21][1]
+    m = (y21 - y0t) / (x21 - x0t)
+    bl = min(p[0] for p in L); br = max(p[0] for p in L)
+    Rt = br - top_inset * (br - bl)
+    def geom(k):
+        xP1 = x0t + Td / (1 - k * m); yP1 = y0t + m * (xP1 - x0t)
+        return xP1, yP1, xP1 + k * (yu - yP1)
+    lo, hi = 0.02, 1.2
+    for _ in range(60):
+        k = (lo + hi) / 2
+        if geom(k)[2] > Rt: hi = k
+        else: lo = k
+    xP1, yP1, _ = geom(k)
+    xl = lambda y: x0t + k * (y - y0t)
+    xr = lambda y: xP1 + k * (y - yP1)
+    return dict(L=L, Td=Td, bar_th=bar_th, ytop=ytop, yu=yu, P0=(x0t, y0t), P1=(xP1, yP1), k=k, xl=xl, xr=xr,
+                bl=bl, br=br, Rt=xr(yu))
+
+
+def ezh_top_pts(F, xb0, sink=25.0):
+    """Top bar + diagonal outline.  Its lower end is the bowl's waist edge (P0..P1) continued `sink` units into the bowl's
+    own ink, so the two contours overlap instead of merely touching (they stay joined however the glyph is rescaled)."""
+    P0, P1 = F["P0"], F["P1"]; yu, ytop = F["yu"], F["ytop"]
+    return [(P0[0] + 2, P0[1] - sink), (P1[0] - 2, P1[1] - sink), P1, (F["xr"](yu), yu), (F["xr"](yu), ytop),
+            (xb0, ytop), (xb0, yu), (F["xl"](yu), yu), P0]
+
+
+def ezh_capital(c):
+    """Ʒ : bowl of `three` + flat top bar + diagonal landing on the bowl's waist edge (see ezh_frame)."""
+    F = ezh_frame(c)
+    P0, P1 = F["P0"], F["P1"]; ytop, yu = F["ytop"], F["yu"]
+    xb0 = F["xl"](yu) - 0.95 * F["Td"]
+    poly_ = poly(ezh_top_pts(F, xb0), c.sign)
+    return [F["L"], poly_], F["br"]
 
 
 def batch_ezh(c):
@@ -489,31 +526,22 @@ def batch_ldot(c):
 
 
 def batch_sharp_s(c):
-    """ẞ : capital sharp s with a semidomed roof (stem + rounded shoulder + flat roof) running into a Z diagonal that opens
-    into the lower bowl of the family's own three -- the zetoid form of the historical long-s + z ligature.
-    Same node structure in every master: bowl contour, stem rectangle, quarter-ellipse shoulder band, roof + diagonal
-    polygon (the construction of Ʒ with the left end of the roof rounded down into a full-height stem)."""
+    """ẞ : capital sharp s with a semidomed roof (stem + rounded shoulder + flat roof) running into a diagonal that lands on
+    the bowl of the family's `three` -- the zetoid form of the long-s + z ligature.  The diagonal and bowl are the same
+    construction as Ʒ (ezh_frame), so both letters share one joint.  Same node structure in every master: bowl contour,
+    stem rectangle, quarter-ellipse shoulder band, roof + diagonal polygon."""
     M = c.M; S = M.stem
-    three = c.ol("three")[0]
-    L = [tuple(p) for p in three[:22]]
-    zr = runs(c.f, "Z", 359); Td = float(zr[0][1] - zr[0][0])
-    z = c.ol("Z")[0]
-    kz = (z[0][0] - z[1][0]) / (z[0][1] - z[1][1])                      # dx/dy of Z's diagonal
-    bar_th = z[8][1] - z[9][1]
-    xJ, yJ = three[21][0], three[21][1]
-    ytop = M.cap; yu = ytop - bar_th; ylow = 340.0
-    xr = lambda y: xJ + kz * (y - yJ)                                    # right edge of the diagonal at height y
-    bl = min(p[0] for p in L)
-    x0 = bl - 0.80 * S - S                                               # stem left edge: clear of the bowl terminal
+    F = ezh_frame(c, top_inset=0.04)
+    L = F["L"]; ytop, yu, bar_th = F["ytop"], F["yu"], F["bar_th"]
+    x0 = F["bl"] - 0.80 * S - S                                          # stem left edge: clear of the bowl terminal
     rxo = ryo = 0.31 * M.cap                                             # shoulder radius
     cxd, cyd = x0 + rxo, ytop - ryo
     shoulder = arc_band(cxd, cyd, rxo, ryo, rxo - S, ryo - bar_th, 180, 90, c.sign)
     stem = rect(x0, 0, x0 + S, cyd + 2, c.sign)
-    xr_u = xr(yu); xr_l = xr(ylow)
-    roof = poly([(cxd - 2, ytop), (xr(ytop), ytop), (xr_u, yu), (xr_l, ylow), (xr_l - Td, ylow), (xr_u - Td, yu), (cxd - 2, yu)], c.sign)
+    roof = poly(ezh_top_pts(F, cxd - 2), c.sign)
     cs = [L, stem, shoulder, roof]
     lsb = c.bb("germandbls")[0]
     rsb = c.w("three") - c.bb("three")[2]
-    right = max(bbox([L])[2], xr(ytop))
+    right = F["br"]
     cs = shift(cs, lsb - x0, 0)
     c.put(0x1E9E, cs, round(right - x0 + lsb + max(rsb, 40)), src="germandbls")

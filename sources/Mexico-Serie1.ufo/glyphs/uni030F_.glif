@@ -5,20 +5,20 @@
   <anchor x="0" y="208" name="top"/>
   <outline>
     <contour>
-      <point x="40.3" y="27.0" type="line"/>
-      <point x="-44.7" y="168.0" type="line"/>
-      <point x="-171.7" y="146.0" type="line"/>
-      <point x="-159.7" y="105.0"/>
-      <point x="-95.7" y="33.0"/>
-      <point x="-24.7" y="0.0" type="curve"/>
+      <point x="-11.4" y="27.0" type="line"/>
+      <point x="-96.4" y="168.0" type="line"/>
+      <point x="-223.4" y="146.0" type="line"/>
+      <point x="-211.4" y="105.0"/>
+      <point x="-147.4" y="33.0"/>
+      <point x="-76.4" y="0.0" type="curve"/>
     </contour>
     <contour>
-      <point x="171.7" y="27.0" type="line"/>
-      <point x="86.7" y="168.0" type="line"/>
-      <point x="-40.3" y="146.0" type="line"/>
-      <point x="-28.3" y="105.0"/>
-      <point x="35.7" y="33.0"/>
-      <point x="106.7" y="0.0" type="curve"/>
+      <point x="223.4" y="27.0" type="line"/>
+      <point x="138.4" y="168.0" type="line"/>
+      <point x="11.4" y="146.0" type="line"/>
+      <point x="23.4" y="105.0"/>
+      <point x="87.4" y="33.0"/>
+      <point x="158.4" y="0.0" type="curve"/>
     </contour>
   </outline>
 </glyph>

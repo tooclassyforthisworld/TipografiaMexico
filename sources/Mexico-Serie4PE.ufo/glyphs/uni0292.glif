@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0292" format="2">
-  <advance width="398"/>
+  <advance width="391"/>
   <unicode hex="0292"/>
-  <anchor x="197" y="586" name="top"/>
-  <anchor x="197" y="-330" name="bottom"/>
-  <anchor x="325" y="-270" name="ogonek"/>
-  <anchor x="334" y="433" name="horn"/>
+  <anchor x="193" y="586" name="top"/>
+  <anchor x="193" y="-330" name="bottom"/>
+  <anchor x="319" y="-270" name="ogonek"/>
+  <anchor x="327" y="433" name="horn"/>
   <outline>
     <contour>
       <point x="112.6" y="192.9" type="line"/>
@@ -32,13 +32,15 @@
       <point x="260.0" y="153.4" type="line"/>
     </contour>
     <contour>
-      <point x="46.4" y="424.4" type="line"/>
-      <point x="255.0" y="424.4" type="line"/>
-      <point x="133.4" y="121.9" type="line"/>
-      <point x="244.4" y="121.9" type="line"/>
-      <point x="365.2" y="422.5" type="line"/>
-      <point x="365.2" y="527.8" type="line"/>
-      <point x="46.4" y="527.8" type="line"/>
+      <point x="114.2" y="173.1" type="line"/>
+      <point x="212.6" y="145.6" type="line"/>
+      <point x="214.5" y="173.4" type="line"/>
+      <point x="326.0" y="422.7" type="line"/>
+      <point x="326.0" y="527.8" type="line"/>
+      <point x="114.0" y="527.8" type="line"/>
+      <point x="114.0" y="424.4" type="line"/>
+      <point x="216.2" y="424.4" type="line"/>
+      <point x="112.8" y="193.4" type="line"/>
     </contour>
   </outline>
 </glyph>

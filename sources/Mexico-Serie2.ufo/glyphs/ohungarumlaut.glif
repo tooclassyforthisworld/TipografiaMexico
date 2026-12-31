@@ -5,7 +5,7 @@
   <anchor x="290" y="-74" name="bottom"/>
   <anchor x="475" y="-14" name="ogonek"/>
   <anchor x="489" y="415" name="horn"/>
-  <anchor x="290" y="792" name="top"/>
+  <anchor x="290" y="814" name="top"/>
   <outline>
     <component base="o"/>
     <component base="hungarumlautcomb" xOffset="290.0" yOffset="606.0"/>

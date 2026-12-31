@@ -76,14 +76,18 @@ def add_mark(c, cp, name, contours, kind, center=True):
     c.made.append(name)
 
 
-def horn_shape(c, ax, ay):
-    """Horn leaving the body at (ax, ay) and rising to the right (stem S keeps it consistent per master)."""
-    S = c.M.stem * 1.30
+def horn_shape(c, ay, xm, xo):
+    """Horn grown from the *outer* edge of the stroke: its two attachment points sit inside the stroke (xm = middle of the
+    stroke at that height) and every other point lies outside it (xo = outer edge), so the counter is never touched.
+    It rises to the right and tapers to a tip lighter than the stem."""
+    S = c.M.stem
+    y0, y1 = ay - 0.55 * S, ay + 0.50 * S
+    tx = xo(ay) + 0.62 * S; ty = ay + 1.25 * S; tw = 0.72 * S
     d = [
-        ("M", ax - 0.30 * S, ay - 0.50 * S),
-        ("C", ax + 0.45 * S, ay - 0.50 * S, ax + 0.82 * S, ay + 0.15 * S, ax + 0.85 * S, ay + 1.20 * S),
-        ("L", ax + 0.20 * S, ay + 1.20 * S),
-        ("C", ax + 0.18 * S, ay + 0.62 * S, ax + 0.00 * S, ay + 0.42 * S, ax - 0.30 * S, ay + 0.40 * S),
+        ("M", xm(y0), y0),
+        ("C", xo(y0) + 0.55 * S, y0, tx, ay - 0.05 * S, tx, ty),
+        ("L", tx - tw, ty),
+        ("C", tx - tw - 0.02 * S, ty - 0.55 * S, xo(y1) + 0.10 * S, y1 + 0.10 * S, xm(y1), y1),
     ]
     return path(d, c.sign)
 
@@ -95,18 +99,41 @@ def horn_letters(c):
         b = c.bb(src); upper = src.isupper()
         top = M.cap if upper else M.xh
         if src in "oO":
-            cx_, cy_ = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
-            hw_, hh_ = (b[2] - b[0]) / 2, (b[3] - b[1]) / 2
-            ax, ay = cx_ + 0.74 * (hw_ - 0.5 * S), cy_ + 0.74 * (hh_ - 0.5 * S)
+            cy_ = (b[1] + b[3]) / 2; hh_ = (b[3] - b[1]) / 2
+            ay = cy_ + 0.74 * (hh_ - 0.5 * S)
         else:
-            r = runs(c.f, src, top - 30); ax, ay = r[-1][1] - 0.45 * S, top - 0.80 * S
-        cs = c.ol(src) + [horn_shape(c, ax, ay)]
+            ay = top - 0.80 * S
+        def xo(y, src=src):
+            r = runs(c.f, src, y); return r[-1][1]
+        def xm(y, src=src):
+            r = runs(c.f, src, y)[-1]; return r[1] - 0.5 * min(r[1] - r[0], 1.1 * S)
+        cs = c.ol(src) + [horn_shape(c, ay, xm, xo)]
         x1 = bbox(cs)[2]
-        w0 = c.w(src)
-        width = max(w0, x1 + 40)
-        anchors = []
+        width = max(c.w(src), x1 + 40)
         c.put(cp, cs, width, src=src, name=nm)
-        # keep the base's own anchors (added later by anchor pass from the *body*, see add_anchors)
+
+
+def double_accents(c):
+    """Double grave (030F) and double acute (030B, ˝, and so Ő ő Ű ű) built from two copies of the family's own grave / acute.
+    The distance between the copies is measured per master from the ink so that the minimum horizontal clearance between
+    the two accents is the same fraction of the stem in every weight and width (a fixed fraction of the accent's box made
+    the slanted strokes touch)."""
+    S = c.M.stem; gap = 0.60 * S
+    def offset(name):
+        b = c.bb(name); m = 1e9; y = b[1] + 3
+        while y < b[3] - 3:
+            r = runs(c.f, name, y)
+            if r: m = min(m, r[0][0] - r[-1][1])
+            y += 4
+        return gap - m
+    for cp, nm, src in ((0x30F, "uni030F", "grave"), (0x30B, "hungarumlautcomb", "acute")):
+        g = c.ol(src); b = bbox(g); d = offset(src); xc = (b[0] + b[2]) / 2
+        add_mark(c, cp, nm, shift(g, -d / 2 - xc, 0) + shift(g, d / 2 - xc, 0), "above")
+    g = c.ol("acute"); d = offset("acute")
+    cs = shift(g, -d / 2, 0) + shift(g, d / 2, 0); bb = bbox(cs)
+    W = round(bb[2] - bb[0] + 2 * 70)
+    write(c.f, "hungarumlaut", shift(cs, W / 2 - (bb[0] + bb[2]) / 2, 0), W, [0x2DD])
+    c.made.append("hungarumlaut")
 
 
 def new_marks(c):
@@ -120,16 +147,14 @@ def new_marks(c):
     cs = warp(q, c.sign, ym, sy * 0.95, 0, (0.78 - sy * 0.95) * S / 2, (0.78 - sy) * M.Hh / 2)
     add_mark(c, 0x309, "hookabovecomb", cs, "above")
     # 030F double grave, 0311 inverted breve, 030D / 0329 vertical lines, 032F inverted breve below
-    g = c.ol("grave"); gb = bbox(g); gw = gb[2] - gb[0]
-    d = 0.62 * gw
-    add_mark(c, 0x30F, "uni030F", shift(g, -d / 2 - (gb[0] + gb[2]) / 2, 0) + shift(g, d / 2 - (gb[0] + gb[2]) / 2, 0), "above")
+    double_accents(c)
     br = c.ol("breve"); bb_ = bbox(br)
     add_mark(c, 0x311, "uni0311", rot180(br, (bb_[0] + bb_[2]) / 2, (bb_[1] + bb_[3]) / 2), "above")
     add_mark(c, 0x32F, "uni032F", rot180(br, (bb_[0] + bb_[2]) / 2, (bb_[1] + bb_[3]) / 2), "below")
     add_mark(c, 0x30D, "uni030D", c.ol("quotesingle"), "above")
     add_mark(c, 0x329, "uni0329", c.ol("quotesingle"), "below")
     # horn (combining): same shape as the drawn horn letters, anchored at its attachment point
-    hs = [horn_shape(c, 0, 0)]
+    hs = [horn_shape(c, 0, lambda y: 0.0, lambda y: 0.5 * S)]
     add_mark(c, 0x31B, "uni031B", hs, "horn", center=False)
     # comma marks
     add_mark(c, 0x326, "uni0326", c.ol("comma"), "below")
@@ -234,6 +259,36 @@ def anchor_drawn_composites(c, glyph_for_cp):
             out.append(Anchor(round(x), round(y), name=name))
         for a in out: g.anchors.append(a)
         n += 1
+    return n
+
+
+def optical_j(c, glyph_for_cp):
+    """J and dotless j carry a hook on the left, so the bounding-box centre sits well left of the stem.  Accents over
+    Ĵ ĵ ǰ are centred on the stem (nudged 0.15 stem-widths toward the hook, where the weight of the letter is)."""
+    f = c.f; S = c.M.stem; n = 0
+    def stem_cx(name, y):
+        r = runs(f, name, y)
+        return (r[-1][0] + r[-1][1]) / 2 if r else None
+    for base, y in (("J", 0.5 * c.M.cap), (glyph_for_cp.get(0x237), 250)):
+        if not base or base not in f: continue
+        xc = stem_cx(base, y)
+        if xc is None: continue
+        tx = round(xc - 0.15 * S)
+        for a in f[base].anchors:
+            if a.name == "top": a.x = tx
+        for cp in (0x134, 0x135, 0x1F0):
+            nm = glyph_for_cp.get(cp)
+            if not nm or nm not in f: continue
+            g = f[nm]
+            if not g.components or g.components[0].baseGlyph != base: continue
+            mk = g.components[1]; mg = f[mk.baseGlyph]
+            ma = {a.name: a.x for a in mg.anchors}
+            ox = tx - ma.get("_top", 0)
+            t = mk.transformation
+            mk.transformation = (t[0], t[1], t[2], t[3], ox, t[5])
+            for a in g.anchors:
+                if a.name == "top": a.x = tx
+            n += 1
     return n
 
 

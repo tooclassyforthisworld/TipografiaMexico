@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1EEE" format="2">
-  <advance width="724"/>
+  <advance width="719"/>
   <unicode hex="1EEE"/>
   <anchor x="328" y="-68" name="bottom"/>
   <anchor x="526" y="-8" name="ogonek"/>

@@ -97,6 +97,8 @@
       <string>hbar</string>
       <string>hcircumflex</string>
       <string>hookabovecomb</string>
+      <string>hungarumlaut</string>
+      <string>hungarumlautcomb</string>
       <string>ibreve</string>
       <string>iogonek</string>
       <string>jcircumflex</string>
@@ -865,7 +867,6 @@
       <string>ring</string>
       <string>ogonek</string>
       <string>tilde</string>
-      <string>hungarumlaut</string>
       <string>pi</string>
       <string>uni0472</string>
       <string>uni0473</string>
@@ -964,7 +965,6 @@
       <string>dotaccentcomb</string>
       <string>dieresiscomb</string>
       <string>uni030A</string>
-      <string>hungarumlautcomb</string>
       <string>uni030C</string>
       <string>dotbelowcomb</string>
       <string>uni0324</string>
@@ -1284,9 +1284,11 @@
       <string>uni02C1</string>
       <string>uni02C8</string>
       <string>uni02D7</string>
+      <string>hungarumlaut</string>
       <string>uni02E4</string>
       <string>uni02EE</string>
       <string>hookabovecomb</string>
+      <string>hungarumlautcomb</string>
       <string>uni030D</string>
       <string>uni030F</string>
       <string>uni0311</string>

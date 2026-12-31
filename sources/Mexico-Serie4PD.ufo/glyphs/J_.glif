@@ -2,7 +2,7 @@
 <glyph name="J" format="2">
   <advance width="319"/>
   <unicode hex="004A"/>
-  <anchor x="147" y="784" name="top"/>
+  <anchor x="206" y="784" name="top"/>
   <anchor x="147" y="-74" name="bottom"/>
   <anchor x="244" y="-14" name="ogonek"/>
   <anchor x="242" y="623" name="horn"/>

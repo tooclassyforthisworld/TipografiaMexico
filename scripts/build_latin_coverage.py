@@ -147,6 +147,7 @@ def run(src):
             if unicodedata.category(chr(cp)) not in ("Lu", "Ll", "Lm", "Lo"): continue
             if MK.build_composite(c, cp, cm, gname): built.append(cp)
         MK.anchor_drawn_composites(c, cmap_of(f))
+        MK.optical_j(c, cmap_of(f))
         # skip list: Bold-only glyphs now exist everywhere
         skip = [n for n in f.lib.get("public.skipExportGlyphs", []) if n not in ("germandbls", "pi", "thorn")]
         f.lib["public.skipExportGlyphs"] = skip

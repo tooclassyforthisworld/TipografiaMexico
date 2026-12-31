@@ -60,7 +60,7 @@ def small_letters(c):
     """Modifier letters: superior forms built exactly like the volaes (same reduction and retention)."""
     M = c.M; f = c.f
     items = [(0x2B7, "w", 532), (0x2B8, "y", 532), (0x1DBB, "z", 532), (0x2071, "dotlessi", 532), (0x207F, "n", 532),
-             (0x1D4B, gname(0x25B), 532), (0x1D53, gname(0x254), 532), (0x1DA4, gname(0x269), 532),
+             (0x1D4B, gname(0x25B), 532), (0x1D53, gname(0x254), 532),
              (0x1DB7, gname(0x28A), 532),
              (0x2C0, gname(0x294), 718), (0x2C1, gname(0x295), 718), (0x2E4, gname(0x295), 718)]
     r_s, r_h = sup_retention(M)
@@ -86,6 +86,12 @@ def small_letters(c):
     cs = warp(c.ol("i"), c.sign, ym, SX, 0, (r_s - SX) * M.S / 2, (r_h - ym.k) * M.Hh / 2)
     x0, _, x1, _ = bbox(cs)
     c.put(0x2071, shift(cs, 30 - x0, 0), round(x1 - x0 + 60))
+    # ᶤ  small i with stroke: the family's ɨ (dot + bar) reduced exactly like ⁱ, so the stroke stays straight
+    src = "istroke"; b = bbox(c.ol(src))
+    ym = make_ymap(0, b[3], M.cap - SY * b[3], M.cap)
+    cs = warp(c.ol(src), c.sign, ym, SX, 0, (r_s - SX) * M.S / 2, (r_h - ym.k) * M.Hh / 2)
+    x0, _, x1, _ = bbox(cs)
+    c.put(0x1DA4, shift(cs, 30 - x0, 0), round(x1 - x0 + 60))
 
 
 # ------------------------------------------------------------------------------------------------- arrows
@@ -197,13 +203,51 @@ def chevrons(c):
 def currency(c):
     M = c.M; S = M.stem; cap, xh = M.cap, M.xh
     T = M.bar
-    # ฿ Thai baht, ₿ bitcoin: B with a vertical bar through it (ticks for the bitcoin form)
-    b = c.bb("B"); xc = (b[0] + b[2]) / 2 - 0.1 * S; v = 0.62 * S
-    finish(c, 0xE3F, c.ol("B") + [rect(xc - v / 2, -75, xc + v / 2, cap + 75, c.sign)], "B")
-    tk = 0.55 * S; xs = (xc - 0.7 * S, xc + 0.7 * S)
-    cs = c.ol("B") + [rect(x - tk / 2, cap, x + tk / 2, cap + 85, c.sign) for x in xs] + \
-        [rect(x - tk / 2, -85, x + tk / 2, 0, c.sign) for x in xs]
-    finish(c, 0x20BF, cs, "B")
+    # ₲ guarani, ฿ baht, ₿ bitcoin: the dollar sign's own device -- a trapezoidal stub at the top and one at the bottom
+    # (never a line through the letter).  Stub height / width / flare are measured on this master's `dollar`.
+    db = c.bb("dollar"); dtop, dbot = db[3], db[1]
+    wr = runs(c.f, "dollar", dtop - 3); w_out = float(wr[0][1] - wr[0][0])
+    sw = 0.78                                                                # inner / outer width, as the dollar's stubs
+
+    def stubs(name, cps, xs_top, xs_bot, k=1.0):
+        """xs_*: stub centres; k scales the stub width.  Stubs sink 24 units into the letter so they never split."""
+        cs = list(c.ol(name)); bb = bbox(cs)
+        for xc_ in xs_top:
+            yi = max(r[1] for r in vruns(c.f, name, xc_)) - 24
+            w = w_out * k
+            cs.append(poly([(xc_ - w * sw / 2, yi), (xc_ + w * sw / 2, yi), (xc_ + w / 2, dtop), (xc_ - w / 2, dtop)], c.sign))
+        for xc_ in xs_bot:
+            yi = min(r[0] for r in vruns(c.f, name, xc_)) + 24
+            w = w_out * k
+            cs.append(poly([(xc_ - w / 2, dbot), (xc_ + w / 2, dbot), (xc_ + w * sw / 2, yi), (xc_ - w * sw / 2, yi)], c.sign))
+        for cp in cps: finish(c, cp, cs, name)
+
+    def flat(name, top):
+        """x-interval along which the outline's top (or bottom) edge is flat."""
+        b_ = c.bb(name); ext = b_[3] if top else b_[1]; xs = []
+        x = b_[0] + 2
+        while x < b_[2] - 2:
+            r = vruns(c.f, name, x)
+            if r and abs((max(q[1] for q in r) if top else min(q[0] for q in r)) - ext) < 6: xs.append(x)
+            x += 3
+        return (min(xs), max(xs)) if xs else (b_[0], b_[2])
+    # ₲ : G, stubs at the apex of its round top and bottom
+    def apex(name, top):
+        b_ = c.bb(name); ext = b_[3] if top else b_[1]; xs = []
+        x = b_[0] + 2
+        while x < b_[2] - 2:
+            r = vruns(c.f, name, x)
+            if r and abs((max(q[1] for q in r) if top else min(q[0] for q in r)) - ext) < 5: xs.append(x)
+            x += 3
+        return (min(xs) + max(xs)) / 2 if xs else (b_[0] + b_[2]) / 2
+    xg = (apex("G", True) + apex("G", False)) / 2
+    stubs("G", [0x20B2], [xg], [xg])
+    ft, fb = flat("B", True), flat("B", False)
+    xt = (ft[0] + ft[1]) / 2; xb_ = (fb[0] + fb[1]) / 2; xm = (xt + xb_) / 2
+    stubs("B", [0xE3F], [xm], [xm])                                          # ฿  one stub top and bottom
+    L = min(ft[1] - ft[0], fb[1] - fb[0]); x0_ = max(ft[0], fb[0])
+    xs2 = [x0_ + 0.27 * L, x0_ + 0.73 * L]
+    stubs("B", [0x20BF], xs2, xs2, k=0.62)                                   # ₿  two narrower stubs
     # ₦ ₩ ₭ ₱ ₴ ₽ ₮ ₸ ₵ ₡ ₺ ₫ ₨
     def two_bars(cp, src, y1, y2, ext=0.35):
         b = c.bb(src); w = b[2] - b[0]

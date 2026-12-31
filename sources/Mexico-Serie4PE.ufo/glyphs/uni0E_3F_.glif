@@ -43,10 +43,16 @@
       <point x="224.0" y="94.0" type="curve" smooth="yes"/>
     </contour>
     <contour>
-      <point x="201.2" y="-75.0" type="line"/>
-      <point x="266.7" y="-75.0" type="line"/>
-      <point x="266.7" y="793.0" type="line"/>
-      <point x="201.2" y="793.0" type="line"/>
+      <point x="115.4" y="694.0" type="line"/>
+      <point x="196.1" y="694.0" type="line"/>
+      <point x="207.5" y="816.0" type="line"/>
+      <point x="104.0" y="816.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="104.0" y="-104.0" type="line"/>
+      <point x="207.5" y="-104.0" type="line"/>
+      <point x="196.1" y="23.5" type="line"/>
+      <point x="115.4" y="23.5" type="line"/>
     </contour>
   </outline>
 </glyph>

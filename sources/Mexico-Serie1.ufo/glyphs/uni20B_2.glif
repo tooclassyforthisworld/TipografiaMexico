@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni20B2" format="2">
-  <advance width="909"/>
+  <advance width="776"/>
   <unicode hex="20B2"/>
   <outline>
     <contour>
@@ -36,10 +36,16 @@
       <point x="717.0" y="111.0" type="curve"/>
     </contour>
     <contour>
-      <point x="421.0" y="283.5" type="line"/>
-      <point x="869.0" y="283.5" type="line"/>
-      <point x="869.0" y="387.0" type="line"/>
-      <point x="421.0" y="387.0" type="line"/>
+      <point x="361.7" y="700.0" type="line"/>
+      <point x="460.3" y="700.0" type="line"/>
+      <point x="474.2" y="804.0" type="line"/>
+      <point x="347.8" y="804.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="347.8" y="-103.0" type="line"/>
+      <point x="474.2" y="-103.0" type="line"/>
+      <point x="460.3" y="17.0" type="line"/>
+      <point x="361.7" y="17.0" type="line"/>
     </contour>
   </outline>
 </glyph>
