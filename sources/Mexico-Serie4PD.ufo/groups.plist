@@ -39,11 +39,11 @@
     <key>public.kern1.C</key>
     <array>
       <string>C</string>
-      <string>Ccedilla</string>
       <string>uni023B</string>
       <string>uni0187</string>
       <string>uni20B5</string>
       <string>colonmonetary</string>
+      <string>Ccedilla</string>
       <string>Cacute</string>
       <string>Ccircumflex</string>
       <string>Cdotaccent</string>
@@ -190,9 +190,9 @@
     <key>public.kern1.c</key>
     <array>
       <string>c</string>
-      <string>ccedilla</string>
       <string>uni023C</string>
       <string>uni0188</string>
+      <string>ccedilla</string>
       <string>cacute</string>
       <string>ccircumflex</string>
       <string>cdotaccent</string>
@@ -450,12 +450,12 @@
     <key>public.kern2.C</key>
     <array>
       <string>C</string>
-      <string>Ccedilla</string>
       <string>uni0186</string>
       <string>uni023B</string>
       <string>uni0187</string>
       <string>uni20B5</string>
       <string>colonmonetary</string>
+      <string>Ccedilla</string>
       <string>Cacute</string>
       <string>Ccircumflex</string>
       <string>Cdotaccent</string>
@@ -614,11 +614,11 @@
     <key>public.kern2.c</key>
     <array>
       <string>c</string>
-      <string>ccedilla</string>
       <string>uni0254</string>
       <string>uni025B</string>
       <string>uni023C</string>
       <string>uni0188</string>
+      <string>ccedilla</string>
       <string>cacute</string>
       <string>ccircumflex</string>
       <string>cdotaccent</string>

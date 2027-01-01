@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
   <dict>
+    <key>org.tipografiamexico.five-balanced</key>
+    <true/>
     <key>org.tipografiamexico.generated</key>
     <array>
       <string>AEacute</string>
@@ -793,7 +795,6 @@
       <string>Adieresis</string>
       <string>Aring</string>
       <string>AE</string>
-      <string>Ccedilla</string>
       <string>Egrave</string>
       <string>Eacute</string>
       <string>Ecircumflex</string>
@@ -824,7 +825,6 @@
       <string>adieresis</string>
       <string>aring</string>
       <string>ae</string>
-      <string>ccedilla</string>
       <string>egrave</string>
       <string>eacute</string>
       <string>ecircumflex</string>
@@ -1009,6 +1009,8 @@
       <string>onequarter</string>
       <string>onehalf</string>
       <string>threequarters</string>
+      <string>Ccedilla</string>
+      <string>ccedilla</string>
       <string>Abreve</string>
       <string>abreve</string>
       <string>Aogonek</string>

@@ -38,6 +38,7 @@ Las fuentes originales tenían detalles que sólo se notan al usarlas en serio. 
 * **Regular más condensado:** en «MÉXICO» la X era demasiado estrecha frente a las demás letras y la pareja C–O quedaba floja. La X de las series 4PD y 4PE recupera su proporción (1.05 veces la H, con el mismo grosor de trazo) y C–O lleva un kerning que crece con la condensación.
 * **Ʒ ʒ Ƹ ƹ ẞ:** el trazo horizontal superior abarca todo el ancho del bowl, y la ẞ en negrita se dimensiona a partir de su bowl para no ensancharse.
 * **Okina ʻ (U+02BB):** es la ʼ girada 180°, a la misma altura que ella y que las letras modificadoras.
+* **El 5 equilibrado:** tenía la cabeza grande y la panza chica; ahora la panza es mayor y la barra superior más corta (`scripts/fix_five_balance.py`).
 * **Cedillas iguales en toda la familia:** Ç ç Ş ş Ţ ţ Ȩ ȩ Ḑ ḑ Ḩ ḩ y la cedilla suelta comparten un solo dibujo, con la misma profundidad (las de letras redondas ya no bajaban más) y un trazo que sigue el peso de cada master.
 * **Corchetes angulares ⟨ ⟩:** modulados como los paréntesis (finos en los extremos, gruesos al centro) y con su peso, en lugar de dos rectas de grosor uniforme.
 * **Saltillos Ꞌ ꞌ** dibujados con el cuerpo del signo `!` sin su punto, no como una comilla; **ɨ** con su punto.
