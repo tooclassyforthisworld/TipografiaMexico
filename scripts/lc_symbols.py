@@ -186,18 +186,39 @@ def shapes(c):
 
 # ------------------------------------------------------------------------------------------------- misc symbols
 def chevrons(c):
-    M = c.M; S = M.stem; sg = c.sign
-    top, bot = 735.0, -205.0
-    xl, xr = 60.0, 270.0
-    tp = 0.62 * S
-    mid = (top + bot) / 2
-    def mk(flip):
-        a, b_, d = (xr, top), (xl, mid), (xr, bot)
-        if flip: a, b_, d = (xl, top), (xr, mid), (xl, bot)
-        def ext(p, q, e):
-            L = math.hypot(q[0] - p[0], q[1] - p[1]); return (q[0] + (q[0] - p[0]) / L * e, q[1] + (q[1] - p[1]) / L * e)
-        return [diag(c, a, ext(a, b_, tp * 0.5), tp), diag(c, d, ext(d, b_, tp * 0.5), tp)]
-    c.put(0x27E8, mk(False), 330); c.put(0x27E9, mk(True), 330)
+    """⟨ ⟩ : two tapered arms meeting at an apex, modulated like the family's parentheses -- thin at the ends, fat at the middle.
+    End thickness and height are the parenthesis' own (end-cut length, extremes); apex thickness is 0.9 of the parenthesis' thickness
+    at mid-height.  One six-node contour in every master."""
+    f = c.f; sg = c.sign
+    pb = c.bb("parenleft"); top, bot = pb[3], pb[1]; mid = (top + bot) / 2
+    r = runs(f, "parenleft", mid); tm = 0.90 * (r[0][1] - r[0][0])
+    pts = sorted([(p.x, p.y) for ct in f["parenleft"].contours for p in ct.points], key=lambda q: -q[1])[:2]
+    te = math.dist(*pts)
+    dxs = 0.80 * (pb[2] - pb[0])                                   # horizontal run of the centre line
+    # upper arm A (top end) -> B (apex); normals: n_in points to the inside (+x side) of the chevron
+    def arm(ay):
+        vx, vy = -dxs, mid - ay; L = math.hypot(vx, vy); vx, vy = vx / L, vy / L
+        nin = (-vy, vx)
+        return vx, vy, nin
+    ay = top - te / 2 * abs(arm(top)[2][1]) - 0.0                  # so the end cut's upper corner touches the top
+    for _ in range(4):
+        vx, vy, nin = arm(ay); ay = top - te / 2 * abs(nin[1])
+    vx, vy, nin = arm(ay)
+    A = (dxs, ay); B = (0.0, mid)
+    def edge(side, tt_a, tt_b):                                    # side = +1 inner, -1 outer
+        return ((A[0] + side * nin[0] * tt_a / 2, A[1] + side * nin[1] * tt_a / 2),
+                (B[0] + side * nin[0] * tt_b / 2, B[1] + side * nin[1] * tt_b / 2))
+    def at_mid(e):                                                 # x where edge crosses y = mid
+        (x0, y0), (x1, y1) = e; t = (mid - y0) / (y1 - y0); return x0 + t * (x1 - x0)
+    eo, ei = edge(-1, te, tm), edge(+1, te, tm)
+    xo, xi = at_mid(eo), at_mid(ei)
+    mir = lambda p: (p[0], 2 * mid - p[1])
+    P = [eo[0], (xo, mid), mir(eo[0]), mir(ei[0]), (xi, mid), ei[0]]
+    x0 = min(p[0] for p in P); x1 = max(p[0] for p in P)
+    lsb = pb[0]; W = round(x1 - x0 + 2 * lsb)
+    left = [(p[0] - x0 + lsb, p[1]) for p in P]
+    right = [(W - q[0], q[1]) for q in left]
+    c.put(0x27E8, [poly(left, sg)], W); c.put(0x27E9, [poly(right, sg)], W)
 
 
 def currency(c):

@@ -292,6 +292,29 @@ def optical_j(c, glyph_for_cp):
     return n
 
 
+def unify_cedillas(c):
+    """One cedilla for the whole family.  The combining mark (uni0327) and the spacing cedilla (¸) are the same drawing; it is given
+    the weight of this master (stroke 57.5 + 0.25 x (stem - 100): 57 in the Regular masters, 70 in the Bold ones, which is what the
+    designer's own Ç did), keeping its hook bottom at -228.  Idempotent: only the difference to the target is applied."""
+    f = c.f; S = c.M.stem
+    target = 57.5 + 0.25 * (S - 100.0)
+    r = runs(f, "cedilla", -40)
+    if not r: return
+    cur = r[0][1] - r[0][0]; d = (target - cur) / 2
+    if abs(d) < 0.5: return
+    for nm in ("cedilla", "uni0327"):
+        g = f[nm]; ol = outline(f, nm); b0 = bbox(ol)
+        ol = warp(ol, c.sign, None, 1.0, 0.0, d, d)
+        b1 = bbox(ol); ol = shift(ol, 0, b0[1] - b1[1])               # keep the hook bottom where it was
+        write(f, nm, ol, g.width, list(g.unicodes), [(a.name, a.x, a.y) for a in g.anchors], gen=False)
+
+
+def cedilla_c(c, cm):
+    """Ç and ç as C / c + the common cedilla (the drawn ones had a smaller, differently weighted hook)."""
+    for cp in (0xC7, 0xE7):
+        build_composite(c, cp, cm, lambda q: {0xC7: "Ccedilla", 0xE7: "ccedilla"}[q])
+
+
 def build_composite(c, cp, glyph_for_cp, nm_for):
     """Return True when a composite for `cp` was built."""
     f = c.f
@@ -353,6 +376,7 @@ def build_composite(c, cp, glyph_for_cp, nm_for):
         ma = {a.name: (a.x, a.y) for a in mg.anchors}
         if "_" + fam not in ma: return False
         ox, oy = att[fam][0] - ma["_" + fam][0], att[fam][1] - ma["_" + fam][1]
+        if kind == "cedilla": oy = -228.0 - mg.getBounds(f)[1]      # every cedilla hangs to the same depth, whatever the letter's overshoot
         comps.append((mg.name, (1, 0, 0, 1, ox, oy)))
         if fam in ma: att[fam] = (ma[fam][0] + ox, ma[fam][1] + oy)
     g = write(f, nm_for(cp), [], base.width, [cp], None, comps)

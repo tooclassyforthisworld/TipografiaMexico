@@ -141,11 +141,13 @@ def run(src):
         SY.currency(c); SY.misc(c)
         anchors_missing_only(c, [n for n in base_letter_names(f) if n not in {a for a in []}])
         MK.new_marks(c)
+        MK.unify_cedillas(c)
         cm = cmap_of(f); built = []
         for cp in sorted(ok_set):
             if cp in cm: continue
             if unicodedata.category(chr(cp)) not in ("Lu", "Ll", "Lm", "Lo"): continue
             if MK.build_composite(c, cp, cm, gname): built.append(cp)
+        MK.cedilla_c(c, cmap_of(f))
         MK.anchor_drawn_composites(c, cmap_of(f))
         MK.optical_j(c, cmap_of(f))
         # skip list: Bold-only glyphs now exist everywhere

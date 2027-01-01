@@ -5,9 +5,9 @@
   <anchor x="268" y="607" name="top"/>
   <anchor x="439" y="-12" name="ogonek"/>
   <anchor x="450" y="417" name="horn"/>
-  <anchor x="268" y="-280" name="bottom"/>
+  <anchor x="268" y="-268" name="bottom"/>
   <outline>
     <component base="e"/>
-    <component base="uni0327" xOffset="268.0" yOffset="-72.0"/>
+    <component base="uni0327" xOffset="268.0" yOffset="-60.0"/>
   </outline>
 </glyph>

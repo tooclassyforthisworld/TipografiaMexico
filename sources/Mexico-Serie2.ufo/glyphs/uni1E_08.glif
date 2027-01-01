@@ -5,10 +5,10 @@
   <anchor x="497" y="-9" name="ogonek"/>
   <anchor x="514" y="595" name="horn"/>
   <anchor x="303" y="1000" name="top"/>
-  <anchor x="303" y="-277" name="bottom"/>
+  <anchor x="303" y="-268" name="bottom"/>
   <outline>
     <component base="C"/>
-    <component base="uni0327" xOffset="303.0" yOffset="-69.0"/>
+    <component base="uni0327" xOffset="303.0" yOffset="-60.0"/>
     <component base="acutecomb" xOffset="303.0" yOffset="792.0"/>
   </outline>
 </glyph>

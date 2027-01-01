@@ -10,6 +10,7 @@
       <string>Aringacute</string>
       <string>Cacute</string>
       <string>Ccaron</string>
+      <string>Ccedilla</string>
       <string>Ccircumflex</string>
       <string>Cdotaccent</string>
       <string>Dcaron</string>
@@ -73,6 +74,7 @@
       <string>arrowupdn</string>
       <string>cacute</string>
       <string>ccaron</string>
+      <string>ccedilla</string>
       <string>ccircumflex</string>
       <string>cdotaccent</string>
       <string>chi</string>
